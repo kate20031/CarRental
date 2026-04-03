@@ -1,0 +1,9 @@
+{
+  "name": "lab1-mvc",
+  "version": "1.0.0",
+  "main": "src/core/server/httpServer.js",
+  "type": "commonjs",
+  "dependencies": {
+    "pg": "^8.11.0"
+  }
+}
