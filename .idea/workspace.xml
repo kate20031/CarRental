@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cc631569-c606-44af-be0f-5c591ec7c7c2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../car_rental/config/appConfig.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/config/dbConfig.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/config/env.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/db/crud_examples.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/db/migrations.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/db/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/db/seed.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/logs/app.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/public/css/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/public/js/frontend.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/middlewares/authMiddleware.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/middlewares/guardMiddleware.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/routes/authRoutes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/routes/courseRoutes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/routes/indexRoutes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/routes/userRoutes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/services/authService.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/services/courseService.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/services/userService.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/views/courses.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/views/dashboard.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/views/layouts/main.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/src/views/users.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/tests/unit/auth.test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/tests/unit/course.test.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../car_rental/tests/unit/userDAO.test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/.idea/CarRental.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/.idea/CarRental.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/controllers/authController.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/controllers/authController.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/controllers/userController.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/controllers/userController.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/core/auth/sessionManager.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/core/auth/sessionManager.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/core/router/router.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/core/router/router.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/core/server/httpServer.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/core/server/httpServer.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../car_rental/src/dao/userDAO.py" beforeDir="false" afterPath="$PROJECT_DIR$/../car_rental/src/dao/userDAO.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="SQL File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../car_rental" />
+    <option name="ROOT_SYNC" value="DONT_SYNC" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3Bq1fqpaZkzqH9U4DUHyX1IZzBk" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/ubuntu/PycharmProjects/CarRental&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/../car_rental/src/views" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="DjangoTestsConfigurationType">
+      <module name="CarRental" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="TARGET" value="" />
+      <option name="SETTINGS_FILE" value="" />
+      <option name="CUSTOM_SETTINGS" value="false" />
+      <option name="USE_OPTIONS" value="false" />
+      <option name="OPTIONS" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Python.FlaskServer">
+      <module name="CarRental" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="Tox" factoryName="Tox">
+      <module name="CarRental" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Docutils task">
+      <module name="CarRental" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="docs" factoryName="Sphinx task">
+      <module name="CarRental" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="docutils_input_file" value="" />
+      <option name="docutils_output_file" value="" />
+      <option name="docutils_params" value="" />
+      <option name="docutils_task" value="" />
+      <option name="docutils_open_in_browser" value="false" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-PY-252.23892.515" />
+        <option value="bundled-python-sdk-7e47963ff851-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cc631569-c606-44af-be0f-5c591ec7c7c2" name="Changes" comment="" />
+      <created>1775201893125</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775201893125</updated>
+      <workItem from="1775201894154" duration="5898000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
