@@ -4,7 +4,7 @@
     <content url="file://$MODULE_DIR$/../car_rental">
       <excludeFolder url="file://$MODULE_DIR$/../car_rental/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="Python 3.12 (CarRental)" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="Python 3.12" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
