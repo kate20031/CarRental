@@ -1,10 +1,22 @@
-<h1>Users</h1>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car Rental - Users</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
 
-<form method="POST" action="/users/create">
-    <input name="name">
-    <button>Create</button>
-</form>
+<h1> Car Rental Admin</h1>
 
-<pre>
-{{users}}
-</pre>
+<div class="container">
+
+    <a href="/users/create">+ Add User</a>
+
+    <ul>
+        {{users}}
+    </ul>
+
+</div>
+
+</body>
+</html>

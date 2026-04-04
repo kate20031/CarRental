@@ -1,0 +1,111 @@
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    font-family: "Inter", Arial, sans-serif;
+    background: #0f172a; /* dark navy */
+    color: #e2e8f0;
+}
+
+/* ===== HEADER ===== */
+h1 {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #111827;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* ===== LINKS / BUTTONS ===== */
+a {
+    display: inline-block;
+    margin: 10px 5px;
+    padding: 10px 16px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+a:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ===== LIST (cars/users) ===== */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #1f2937;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+}
+
+li:hover {
+    background: #273244;
+}
+
+/* ===== FORM ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #0b1220;
+    color: white;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.3);
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #334155;
+    font-size: 12px;
+}
