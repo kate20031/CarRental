@@ -1,16 +1,22 @@
-def render(template, context):
-    path = f"src/views/{template}"
+import os
+from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-    with open(path, "r", encoding="utf-8") as f:
-        html = f.read()
 
-    for key, value in context.items():
-        if isinstance(value, list):
-            items = ""
-            for item in value:
-                items += f"<li>{item.username}</li>"
-            html = html.replace("{{" + key + "}}", items)
-        else:
-            html = html.replace("{{" + key + "}}", str(value))
+class ViewEngine:
 
-    return html
+    def __init__(self):
+        templates_path = os.path.join(os.getcwd(), "src", "views")
+
+        self.env = Environment(
+            loader=FileSystemLoader(templates_path),
+            autoescape=select_autoescape(['html', 'xml'])
+        )
+
+    def render(self, template_name: str, context: dict):
+        template = self.env.get_template(template_name)
+
+        # додаємо глобальні змінні (наприклад user)
+        if "user" not in context:
+            context["user"] = None
+
+        return template.render(**context)

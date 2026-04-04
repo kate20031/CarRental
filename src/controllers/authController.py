@@ -1,39 +1,45 @@
-from urllib.parse import parse_qs
-from src.core.auth.sessionManager import create_session
+from src.core.mvc.controllerBase import ControllerBase
+from src.services.authService import AuthService
+from src.core.logger.logger import logger
 
-def login_page(req):
-    with open("src/views/auth/login.html", "r") as f:
-        html = f.read()
 
-    req.send_response(200)
-    req.send_header("Content-Type", "text/html; charset=utf-8")
-    req.end_headers()
+class AuthController(ControllerBase):
 
-    req.wfile.write(html.encode("utf-8"))
+    def __init__(self):
+        super().__init__()
+        self.auth_service = AuthService()
 
-def login(req):
-    from urllib.parse import parse_qs
-    from src.core.auth.sessionManager import create_session
-    from src.dao.userDAO import get_user_by_credentials
+    def login_page(self, request):
+        return self.render("auth/login.html")
 
-    length = int(req.headers.get("Content-Length"))
-    body = req.rfile.read(length).decode()
-    data = parse_qs(body)
+    def login(self, request):
+        data = request.get("data", {})
+        username = data.get("username")
+        password = data.get("password")
 
-    username = data.get("username", [""])[0]
-    password = data.get("password", [""])[0]
+        user = self.auth_service.authenticate(username, password)
 
-    # 🔥 ОЦЕ ЗАМІНА conn.cursor()
-    user = get_user_by_credentials(username, password)
+        if not user:
+            logger.warning(f"Failed login attempt for username: {username}")
+            return self.render("auth/login.html", {"error": "Invalid credentials"})
 
-    if user:
-        sid = create_session(user.username)
+        session_id = self.auth_service.create_session(user)
 
-        req.send_response(302)
-        req.send_header("Set-Cookie", f"sid={sid}")
-        req.send_header("Location", "/users")
-        req.end_headers()
-    else:
-        req.send_response(401)
-        req.end_headers()
-        req.wfile.write(b"Invalid credentials")
+        response = self.redirect("/dashboard")
+        response["headers"]["Set-Cookie"] = f"session_id={session_id}; Path=/; HttpOnly"
+
+        logger.info(f"User '{username}' logged in")
+
+        return response
+
+    def logout(self, request):
+        cookies = request.get("cookies", {})
+        session_id = cookies.get("session_id")
+
+        if session_id:
+            self.auth_service.destroy_session(session_id)
+
+        response = self.redirect("/login")
+        response["headers"]["Set-Cookie"] = "session_id=deleted; Path=/; Max-Age=0; HttpOnly"
+
+        return response

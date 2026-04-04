@@ -1,0 +1,64 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Адмін — Повернення{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Реєстрація повернення автомобіля</h2>
+
+    <form method="post" action="/admin/returns/create">
+        <label for="order_id">ID замовлення</label>
+        <input type="number" id="order_id" name="order_id" required>
+
+        <label for="fuel_level">Рівень пального</label>
+        <input type="text" id="fuel_level" name="fuel_level">
+
+        <label for="mileage">Пробіг</label>
+        <input type="number" id="mileage" name="mileage">
+
+        <label for="notes">Примітки</label>
+        <input type="text" id="notes" name="notes">
+
+        <button type="submit" class="btn btn-primary">Зареєструвати повернення</button>
+    </form>
+</div>
+
+<div class="card">
+    <h2>Список повернень</h2>
+
+    {% if returns %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Замовлення</th>
+                    <th>Клієнт</th>
+                    <th>Авто</th>
+                    <th>Номер</th>
+                    <th>Дата повернення</th>
+                    <th>Пальне</th>
+                    <th>Пробіг</th>
+                    <th>Примітки</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in returns %}
+                    <tr>
+                        <td>{{ item.id }}</td>
+                        <td>{{ item.order_id }}</td>
+                        <td>{{ item.user_full_name }}</td>
+                        <td>{{ item.brand }} {{ item.model }}</td>
+                        <td>{{ item.plate_number }}</td>
+                        <td>{{ item.returned_at }}</td>
+                        <td>{{ item.fuel_level or '-' }}</td>
+                        <td>{{ item.mileage or '-' }}</td>
+                        <td>{{ item.notes or '-' }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Повернення відсутні.</p>
+    {% endif %}
+</div>
+{% endblock %}

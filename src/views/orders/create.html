@@ -1,0 +1,24 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Створити замовлення{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Оформлення замовлення</h2>
+
+    <form method="post" action="/orders/create">
+        <input type="hidden" name="car_id" value="{{ car_id }}">
+
+        <label for="passport_data">Паспортні дані</label>
+        <input type="text" id="passport_data" name="passport_data" required>
+
+        <label for="rental_start">Дата початку оренди</label>
+        <input type="date" id="rental_start" name="rental_start" required>
+
+        <label for="rental_end">Дата завершення оренди</label>
+        <input type="date" id="rental_end" name="rental_end" required>
+
+        <button type="submit" class="btn btn-primary">Створити замовлення</button>
+    </form>
+</div>
+{% endblock %}

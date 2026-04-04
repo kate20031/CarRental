@@ -1,0 +1,55 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Мої замовлення{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Мої замовлення</h2>
+
+    {% if orders %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Автомобіль</th>
+                    <th>Номер</th>
+                    <th>Період</th>
+                    <th>Сума</th>
+                    <th>Статус</th>
+                    <th>Причина відмови</th>
+                    <th>Дії</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for order in orders %}
+                    <tr>
+                        <td>{{ order.id }}</td>
+                        <td>{{ order.brand }} {{ order.model }}</td>
+                        <td>{{ order.plate_number }}</td>
+                        <td>{{ order.rental_start }} - {{ order.rental_end }}</td>
+                        <td>{{ order.total_price }}</td>
+                        <td>
+                            <span class="badge badge-{{ order.status }}">
+                                {{ order.status }}
+                            </span>
+                        </td>
+                        <td>{{ order.rejection_reason or '-' }}</td>
+                        <td>
+                            <a class="btn btn-primary" href="/orders/details?id={{ order.id }}">Деталі</a>
+
+                            {% if order.status == 'approved' %}
+                                <form method="post" action="/orders/pay" style="display:inline;">
+                                    <input type="hidden" name="order_id" value="{{ order.id }}">
+                                    <button type="submit" class="btn btn-success">Оплатити</button>
+                                </form>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>У вас ще немає замовлень.</p>
+    {% endif %}
+</div>
+{% endblock %}

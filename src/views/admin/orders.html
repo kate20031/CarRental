@@ -1,0 +1,61 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Адмін — Замовлення{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Усі замовлення</h2>
+
+    {% if orders %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Клієнт</th>
+                    <th>Логін</th>
+                    <th>Авто</th>
+                    <th>Номер</th>
+                    <th>Період</th>
+                    <th>Сума</th>
+                    <th>Статус</th>
+                    <th>Причина відмови</th>
+                    <th>Дії</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for order in orders %}
+                    <tr>
+                        <td>{{ order.id }}</td>
+                        <td>{{ order.user_full_name }}</td>
+                        <td>{{ order.username }}</td>
+                        <td>{{ order.brand }} {{ order.model }}</td>
+                        <td>{{ order.plate_number }}</td>
+                        <td>{{ order.rental_start }} - {{ order.rental_end }}</td>
+                        <td>{{ order.total_price }}</td>
+                        <td>{{ order.status }}</td>
+                        <td>{{ order.rejection_reason or '-' }}</td>
+                        <td>
+                            {% if order.status == 'pending' %}
+                                <form method="post" action="/admin/orders/approve" style="display:inline;">
+                                    <input type="hidden" name="order_id" value="{{ order.id }}">
+                                    <button type="submit" class="btn btn-success">Підтвердити</button>
+                                </form>
+
+                                <form method="post" action="/admin/orders/reject" style="display:inline;">
+                                    <input type="hidden" name="order_id" value="{{ order.id }}">
+                                    <input type="text" name="reason" placeholder="Причина відмови" required>
+                                    <button type="submit" class="btn btn-danger">Відхилити</button>
+                                </form>
+                            {% else %}
+                                -
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Замовлення відсутні.</p>
+    {% endif %}
+</div>
+{% endblock %}

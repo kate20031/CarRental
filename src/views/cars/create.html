@@ -1,0 +1,31 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Додати автомобіль{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Додати новий автомобіль</h2>
+
+    <form method="post" action="/cars/create">
+        <label for="brand">Марка</label>
+        <input type="text" id="brand" name="brand" required>
+
+        <label for="model">Модель</label>
+        <input type="text" id="model" name="model" required>
+
+        <label for="manufacture_year">Рік випуску</label>
+        <input type="number" id="manufacture_year" name="manufacture_year" required>
+
+        <label for="plate_number">Номерний знак</label>
+        <input type="text" id="plate_number" name="plate_number" required>
+
+        <label for="color">Колір</label>
+        <input type="text" id="color" name="color" required>
+
+        <label for="price_per_day">Ціна за день</label>
+        <input type="number" step="0.01" id="price_per_day" name="price_per_day" required>
+
+        <button type="submit" class="btn btn-primary">Створити</button>
+    </form>
+</div>
+{% endblock %}

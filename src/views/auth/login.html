@@ -1,20 +1,27 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-    <title>Login</title>
+    <meta charset="UTF-8">
+    <title>Вхід</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
+    <div class="login-box card">
+        <h2>Вхід у систему</h2>
 
-<h1> Car Rental Login</h1>
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}
 
-<div class="container">
-    <form method="POST" action="/login">
-        <input name="username" placeholder="Username">
-        <input name="password" type="password" placeholder="Password">
-        <button>Login</button>
-    </form>
-</div>
+        <form method="post" action="/login">
+            <label for="username">Логін</label>
+            <input type="text" id="username" name="username" required>
 
+            <label for="password">Пароль</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit" class="btn btn-primary">Увійти</button>
+        </form>
+    </div>
 </body>
 </html>

@@ -1,0 +1,22 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Деталі замовлення{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Деталі замовлення #{{ order.id }}</h2>
+
+    <p><strong>Клієнт:</strong> {{ order.user_full_name }}</p>
+    <p><strong>Логін:</strong> {{ order.username }}</p>
+    <p><strong>Автомобіль:</strong> {{ order.brand }} {{ order.model }}</p>
+    <p><strong>Номерний знак:</strong> {{ order.plate_number }}</p>
+    <p><strong>Колір:</strong> {{ order.color }}</p>
+    <p><strong>Ціна за день:</strong> {{ order.price_per_day }}</p>
+    <p><strong>Паспортні дані:</strong> {{ order.passport_data }}</p>
+    <p><strong>Період оренди:</strong> {{ order.rental_start }} - {{ order.rental_end }}</p>
+    <p><strong>Загальна сума:</strong> {{ order.total_price }}</p>
+    <p><strong>Статус:</strong> {{ order.status }}</p>
+    <p><strong>Причина відмови:</strong> {{ order.rejection_reason or '-' }}</p>
+    <p><strong>Створено:</strong> {{ order.created_at }}</p>
+</div>
+{% endblock %}

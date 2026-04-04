@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Car Rental System{% endblock %}</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <h1>Car Rental System</h1>
+
+            {% if user %}
+                <div class="nav">
+                    <a href="/dashboard">Dashboard</a>
+                    <a href="/cars">Автомобілі</a>
+                    <a href="/orders/my">Мої замовлення</a>
+
+                    {% if user.role == 'admin' %}
+                        <a href="/cars/create">Додати авто</a>
+                        <a href="/admin/orders">Адмін: Замовлення</a>
+                        <a href="/admin/returns">Адмін: Повернення</a>
+                        <a href="/admin/damages">Адмін: Пошкодження</a>
+                    {% endif %}
+
+                    <form method="post" action="/logout" style="display:inline;">
+                        <button class="btn btn-danger" type="submit">Вийти</button>
+                    </form>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

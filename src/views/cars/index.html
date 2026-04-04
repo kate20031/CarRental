@@ -1,0 +1,57 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Автомобілі{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Список автомобілів</h2>
+
+    {% if cars %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Марка</th>
+                    <th>Модель</th>
+                    <th>Рік</th>
+                    <th>Номер</th>
+                    <th>Колір</th>
+                    <th>Ціна/день</th>
+                    <th>Статус</th>
+                    <th>Дії</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for car in cars %}
+                    <tr>
+                        <td>{{ car.id }}</td>
+                        <td>{{ car.brand }}</td>
+                        <td>{{ car.model }}</td>
+                        <td>{{ car.manufacture_year }}</td>
+                        <td>{{ car.plate_number }}</td>
+                        <td>{{ car.color }}</td>
+                        <td>{{ car.price_per_day }}</td>
+                        <td>{{ car.status }}</td>
+                        <td>
+                            {% if car.status == 'available' %}
+                                <a class="btn btn-primary" href="/orders/create?car_id={{ car.id }}">Орендувати</a>
+                            {% endif %}
+
+                            {% if user.role == 'admin' %}
+                                <a class="btn btn-success" href="/cars/edit?id={{ car.id }}">Редагувати</a>
+
+                                <form method="post" action="/cars/delete" style="display:inline;">
+                                    <input type="hidden" name="id" value="{{ car.id }}">
+                                    <button type="submit" class="btn btn-danger">Видалити</button>
+                                </form>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Автомобілі відсутні.</p>
+    {% endif %}
+</div>
+{% endblock %}

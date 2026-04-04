@@ -1,0 +1,61 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Адмін — Пошкодження{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Створення рахунку за пошкодження</h2>
+
+    <form method="post" action="/admin/damages/create">
+        <label for="order_id">ID замовлення</label>
+        <input type="number" id="order_id" name="order_id" required>
+
+        <label for="description">Опис пошкодження</label>
+        <input type="text" id="description" name="description" required>
+
+        <label for="cost">Вартість ремонту</label>
+        <input type="number" step="0.01" id="cost" name="cost" required>
+
+        <button type="submit" class="btn btn-danger">Створити рахунок</button>
+    </form>
+</div>
+
+<div class="card">
+    <h2>Список рахунків за пошкодження</h2>
+
+    {% if damages %}
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Замовлення</th>
+                    <th>Клієнт</th>
+                    <th>Авто</th>
+                    <th>Номер</th>
+                    <th>Опис</th>
+                    <th>Сума ремонту</th>
+                    <th>Статус рахунку</th>
+                    <th>Дата виставлення</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in damages %}
+                    <tr>
+                        <td>{{ item.id }}</td>
+                        <td>{{ item.order_id }}</td>
+                        <td>{{ item.user_full_name }}</td>
+                        <td>{{ item.brand }} {{ item.model }}</td>
+                        <td>{{ item.plate_number }}</td>
+                        <td>{{ item.description }}</td>
+                        <td>{{ item.repair_cost }}</td>
+                        <td>{{ item.invoice_status }}</td>
+                        <td>{{ item.issued_at }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Рахунки за пошкодження відсутні.</p>
+    {% endif %}
+</div>
+{% endblock %}

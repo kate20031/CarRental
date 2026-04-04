@@ -90,3 +90,105 @@
 [2026-04-04 18:50:43] POST /users/create
 [2026-04-04 18:50:43] GET /users
 [2026-04-04 18:50:43] GET /static/style.css
+2026-04-04 21:47:13,623 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 21:47:16,943 | INFO | car_rental_app | GET /
+2026-04-04 21:47:16,944 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 21:47:16,954 | INFO | car_rental_app | GET /dashboard
+2026-04-04 21:47:16,955 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 21:47:16,978 | INFO | car_rental_app | GET /login
+2026-04-04 21:47:16,979 | ERROR | car_rental_app | Request handling error: 'AuthController' object has no attribute 'view_engine'
+2026-04-04 21:47:16,979 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 500 -
+2026-04-04 21:47:17,171 | INFO | car_rental_app | GET /favicon.ico
+2026-04-04 21:47:17,171 | INFO | car_rental_app | 127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+2026-04-04 21:49:30,430 | INFO | car_rental_app | Server stopped manually
+2026-04-04 21:49:30,431 | INFO | car_rental_app | Server connection closed
+2026-04-04 21:49:32,485 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 21:49:34,435 | INFO | car_rental_app | GET /
+2026-04-04 21:49:34,436 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 21:49:34,440 | INFO | car_rental_app | GET /dashboard
+2026-04-04 21:49:34,440 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 21:49:34,447 | INFO | car_rental_app | GET /login
+2026-04-04 21:49:34,455 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-04-04 21:49:34,491 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 404 -
+2026-04-04 21:49:40,877 | INFO | car_rental_app | POST /login
+2026-04-04 21:49:40,941 | WARNING | car_rental_app | Failed login attempt for username: admin
+2026-04-04 21:49:40,942 | INFO | car_rental_app | 127.0.0.1 - "POST /login HTTP/1.1" 200 -
+2026-04-04 21:49:40,987 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 404 -
+2026-04-04 22:06:29,143 | INFO | car_rental_app | Server stopped manually
+2026-04-04 22:06:29,144 | INFO | car_rental_app | Server connection closed
+2026-04-04 22:09:04,351 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 22:09:07,710 | INFO | car_rental_app | GET /
+2026-04-04 22:09:07,711 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 22:09:07,715 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:09:07,715 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 22:09:07,721 | INFO | car_rental_app | GET /login
+2026-04-04 22:09:07,729 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-04-04 22:14:48,997 | INFO | car_rental_app | Server stopped manually
+2026-04-04 22:14:48,997 | INFO | car_rental_app | Server connection closed
+2026-04-04 22:14:50,342 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 22:14:52,323 | INFO | car_rental_app | GET /
+2026-04-04 22:14:52,323 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 22:14:52,331 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:14:52,332 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 22:14:52,347 | INFO | car_rental_app | GET /login
+2026-04-04 22:14:52,353 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-04-04 22:14:52,387 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:15:04,663 | INFO | car_rental_app | POST /login
+2026-04-04 22:15:04,734 | WARNING | car_rental_app | Failed login attempt for username: admin
+2026-04-04 22:15:04,735 | INFO | car_rental_app | 127.0.0.1 - "POST /login HTTP/1.1" 200 -
+2026-04-04 22:15:04,792 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:16:35,294 | INFO | car_rental_app | Server stopped manually
+2026-04-04 22:16:35,294 | INFO | car_rental_app | Server connection closed
+2026-04-04 22:25:50,736 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 22:25:52,586 | INFO | car_rental_app | GET /
+2026-04-04 22:25:52,586 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 22:25:52,591 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:25:52,591 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 22:25:52,603 | INFO | car_rental_app | GET /login
+2026-04-04 22:25:52,609 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-04-04 22:25:52,630 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:25:59,096 | INFO | car_rental_app | POST /login
+2026-04-04 22:25:59,125 | INFO | car_rental_app | User 'admin' logged in
+2026-04-04 22:25:59,125 | INFO | car_rental_app | 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-04-04 22:25:59,129 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:25:59,136 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 200 -
+2026-04-04 22:25:59,159 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:26:04,531 | INFO | car_rental_app | GET /orders/my
+2026-04-04 22:26:04,595 | ERROR | car_rental_app | Request handling error: 'OrderController' object has no attribute 'view_engine'
+2026-04-04 22:26:04,596 | INFO | car_rental_app | 127.0.0.1 - "GET /orders/my HTTP/1.1" 500 -
+2026-04-04 22:26:08,007 | INFO | car_rental_app | GET /cars/create
+2026-04-04 22:26:08,007 | ERROR | car_rental_app | Request handling error: 'CarController' object has no attribute 'view_engine'
+2026-04-04 22:26:08,008 | INFO | car_rental_app | 127.0.0.1 - "GET /cars/create HTTP/1.1" 500 -
+2026-04-04 22:33:15,746 | INFO | car_rental_app | Server stopped manually
+2026-04-04 22:33:15,746 | INFO | car_rental_app | Server connection closed
+2026-04-04 22:33:17,682 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-04 22:33:20,737 | INFO | car_rental_app | GET /
+2026-04-04 22:33:20,738 | INFO | car_rental_app | 127.0.0.1 - "GET / HTTP/1.1" 302 -
+2026-04-04 22:33:20,742 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:33:20,742 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 302 -
+2026-04-04 22:33:20,748 | INFO | car_rental_app | GET /login
+2026-04-04 22:33:20,754 | INFO | car_rental_app | 127.0.0.1 - "GET /login HTTP/1.1" 200 -
+2026-04-04 22:33:20,789 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:27,560 | INFO | car_rental_app | POST /login
+2026-04-04 22:33:27,608 | INFO | car_rental_app | User 'admin' logged in
+2026-04-04 22:33:27,608 | INFO | car_rental_app | 127.0.0.1 - "POST /login HTTP/1.1" 302 -
+2026-04-04 22:33:27,614 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:33:27,624 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 200 -
+2026-04-04 22:33:27,679 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:32,309 | INFO | car_rental_app | GET /cars/create
+2026-04-04 22:33:32,322 | INFO | car_rental_app | 127.0.0.1 - "GET /cars/create HTTP/1.1" 200 -
+2026-04-04 22:33:32,375 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:33,948 | INFO | car_rental_app | GET /admin/orders
+2026-04-04 22:33:34,039 | INFO | car_rental_app | 127.0.0.1 - "GET /admin/orders HTTP/1.1" 200 -
+2026-04-04 22:33:34,086 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:39,743 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-04 22:33:39,852 | INFO | car_rental_app | Order 1 approved
+2026-04-04 22:33:39,852 | INFO | car_rental_app | 127.0.0.1 - "POST /admin/orders/approve HTTP/1.1" 302 -
+2026-04-04 22:33:39,858 | INFO | car_rental_app | GET /admin/orders
+2026-04-04 22:33:39,907 | INFO | car_rental_app | 127.0.0.1 - "GET /admin/orders HTTP/1.1" 200 -
+2026-04-04 22:33:39,945 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:47,438 | INFO | car_rental_app | GET /dashboard
+2026-04-04 22:33:47,440 | INFO | car_rental_app | 127.0.0.1 - "GET /dashboard HTTP/1.1" 200 -
+2026-04-04 22:33:47,495 | INFO | car_rental_app | 127.0.0.1 - "GET /static/style.css HTTP/1.1" 200 -
+2026-04-04 22:33:50,271 | INFO | car_rental_app | Server stopped manually
+2026-04-04 22:33:50,272 | INFO | car_rental_app | Server connection closed

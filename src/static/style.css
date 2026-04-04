@@ -1,111 +1,157 @@
-/* ===== BASE ===== */
-body {
+/* RESET */
+* {
     margin: 0;
-    font-family: "Inter", Arial, sans-serif;
-    background: #0f172a; /* dark navy */
-    color: #e2e8f0;
-}
-
-/* ===== HEADER ===== */
-h1 {
-    margin: 0;
-    padding: 20px;
-    background: linear-gradient(135deg, #2563eb, #1d4ed8);
-    color: white;
-    font-size: 24px;
-    letter-spacing: 1px;
-}
-
-/* ===== CONTAINER ===== */
-.container {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 25px;
-    background: #111827;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
-}
-
-/* ===== LINKS / BUTTONS ===== */
-a {
-    display: inline-block;
-    margin: 10px 5px;
-    padding: 10px 16px;
-    background: #2563eb;
-    color: white;
-    text-decoration: none;
-    border-radius: 10px;
-    transition: 0.2s;
-    font-weight: 500;
-}
-
-a:hover {
-    background: #1d4ed8;
-    transform: translateY(-2px);
-}
-
-/* ===== LIST (cars/users) ===== */
-ul {
-    list-style: none;
     padding: 0;
+    box-sizing: border-box;
 }
 
-li {
-    background: #1f2937;
-    margin: 10px 0;
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* HEADER */
+.header {
+    background-color: #2c3e50;
     padding: 15px;
-    border-radius: 12px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    transition: 0.2s;
-}
-
-li:hover {
-    background: #273244;
-}
-
-/* ===== FORM ===== */
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-input {
-    padding: 12px;
-    border-radius: 10px;
-    border: 1px solid #334155;
-    background: #0b1220;
     color: white;
-    outline: none;
-    transition: 0.2s;
 }
 
-input:focus {
-    border-color: #2563eb;
-    box-shadow: 0 0 0 2px rgba(37,99,235,0.3);
+.header h1 {
+    font-size: 20px;
 }
 
-/* ===== BUTTON ===== */
-button {
-    padding: 12px;
+.nav {
+    margin-top: 10px;
+}
+
+.nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #ecf0f1;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 8px 12px;
     border: none;
-    border-radius: 10px;
-    background: linear-gradient(135deg, #22c55e, #16a34a);
-    color: white;
-    font-weight: bold;
+    border-radius: 4px;
     cursor: pointer;
-    transition: 0.2s;
+    font-size: 14px;
 }
 
-button:hover {
-    transform: scale(1.03);
+.btn-primary {
+    background-color: #3498db;
+    color: white;
 }
 
+.btn-success {
+    background-color: #2ecc71;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* FORMS */
+form {
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* LOGIN */
+.login-box {
+    max-width: 400px;
+    margin: 100px auto;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ERROR */
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* STATUS BADGES */
 .badge {
-    padding: 5px 10px;
-    border-radius: 999px;
-    background: #334155;
+    padding: 5px 8px;
+    border-radius: 4px;
     font-size: 12px;
+    color: white;
+}
+
+.badge-pending {
+    background-color: orange;
+}
+
+.badge-approved {
+    background-color: #3498db;
+}
+
+.badge-paid {
+    background-color: #2ecc71;
+}
+
+.badge-rejected {
+    background-color: #e74c3c;
+}
+
+.badge-returned {
+    background-color: gray;
 }

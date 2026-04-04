@@ -1,0 +1,41 @@
+{% extends "layouts/main.html" %}
+
+{% block title %}Редагувати автомобіль{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h2>Редагувати автомобіль</h2>
+
+    <form method="post" action="/cars/edit">
+        <input type="hidden" name="id" value="{{ car.id }}">
+
+        <label for="brand">Марка</label>
+        <input type="text" id="brand" name="brand" value="{{ car.brand }}" required>
+
+        <label for="model">Модель</label>
+        <input type="text" id="model" name="model" value="{{ car.model }}" required>
+
+        <label for="manufacture_year">Рік випуску</label>
+        <input type="number" id="manufacture_year" name="manufacture_year" value="{{ car.manufacture_year }}" required>
+
+        <label for="plate_number">Номерний знак</label>
+        <input type="text" id="plate_number" name="plate_number" value="{{ car.plate_number }}" required>
+
+        <label for="color">Колір</label>
+        <input type="text" id="color" name="color" value="{{ car.color }}" required>
+
+        <label for="price_per_day">Ціна за день</label>
+        <input type="number" step="0.01" id="price_per_day" name="price_per_day" value="{{ car.price_per_day }}" required>
+
+        <label for="status">Статус</label>
+        <select id="status" name="status" required>
+            <option value="available" {% if car.status == 'available' %}selected{% endif %}>available</option>
+            <option value="reserved" {% if car.status == 'reserved' %}selected{% endif %}>reserved</option>
+            <option value="rented" {% if car.status == 'rented' %}selected{% endif %}>rented</option>
+            <option value="maintenance" {% if car.status == 'maintenance' %}selected{% endif %}>maintenance</option>
+        </select>
+
+        <button type="submit" class="btn btn-success">Оновити</button>
+    </form>
+</div>
+{% endblock %}
