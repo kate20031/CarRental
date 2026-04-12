@@ -1,38 +1,39 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>{% block title %}Car Rental System{% endblock %}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title or "Car Rental" }}</title>
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <div class="header">
-        <div class="container">
-            <h1>Car Rental System</h1>
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a href="/" class="logo">Car Rental</a>
 
-            {% if user %}
-                <div class="nav">
-                    <a href="/dashboard">Dashboard</a>
-                    <a href="/cars">Автомобілі</a>
-                    <a href="/orders/my">Мої замовлення</a>
-
-                    {% if user.role == 'admin' %}
-                        <a href="/cars/create">Додати авто</a>
-                        <a href="/admin/orders">Адмін: Замовлення</a>
-                        <a href="/admin/returns">Адмін: Повернення</a>
-                        <a href="/admin/damages">Адмін: Пошкодження</a>
+            <nav>
+                {% if user %}
+                    {% if user.role == "admin" %}
+                        <a href="/admin/dashboard">Dashboard</a>
+                        <a href="/admin/orders">Orders</a>
+                        <a href="/admin/returns">Returns</a>
+                        <a href="/admin/damages">Damages</a>
+                        <a href="/logout">Logout</a>
+                    {% else %}
+                        <a href="/customer/dashboard">Dashboard</a>
+                        <a href="/cars">Cars</a>
+                        <a href="/orders/my">My Orders</a>
+                        <a href="/logout">Logout</a>
                     {% endif %}
-
-                    <form method="post" action="/logout" style="display:inline;">
-                        <button class="btn btn-danger" type="submit">Вийти</button>
-                    </form>
-                </div>
-            {% endif %}
+                {% else %}
+                    <a href="/login">Login</a>
+                {% endif %}
+            </nav>
         </div>
-    </div>
+    </header>
 
-    <div class="container">
+    <main class="container page-content">
         {% block content %}{% endblock %}
-    </div>
+    </main>
 </body>
 </html>

@@ -1,17 +1,17 @@
+from http.cookies import SimpleCookie
+
+
 class CookieParser:
-
     @staticmethod
-    def parse(cookie_header: str):
-        cookies = {}
-
+    def parse(cookie_header: str | None) -> dict:
         if not cookie_header:
-            return cookies
+            return {}
 
-        parts = cookie_header.split(";")
+        cookie = SimpleCookie()
+        cookie.load(cookie_header)
 
-        for part in parts:
-            if "=" in part:
-                key, value = part.strip().split("=", 1)
-                cookies[key] = value
+        parsed = {}
+        for key in cookie.keys():
+            parsed[key] = cookie[key].value
 
-        return cookies
+        return parsed

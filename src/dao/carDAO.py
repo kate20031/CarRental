@@ -2,80 +2,48 @@ from src.dao.baseDAO import BaseDAO
 
 
 class CarDAO(BaseDAO):
+    def count_all(self) -> int:
+        query = "SELECT COUNT(*) AS count FROM cars"
+        result = self.fetchone(query)
+        return result["count"] if result else 0
 
-    def get_all(self):
-        query = """
-            SELECT id, brand, model, manufacture_year, plate_number, color,
-                   price_per_day, status, created_at
-            FROM cars
-            ORDER BY brand, model
-        """
-        return self.fetch_all(query)
+    def count_by_status(self, status: str) -> int:
+        query = "SELECT COUNT(*) AS count FROM cars WHERE is_available = %s"
+        result = self.fetchone(query, (status,))
+        return result["count"] if result else 0
 
-    def get_available(self):
+    def find_available(self, limit: int = 5) -> list[dict]:
         query = """
-            SELECT id, brand, model, manufacture_year, plate_number, color,
-                   price_per_day, status, created_at
-            FROM cars
-            WHERE status = 'available'
-            ORDER BY brand, model
-        """
-        return self.fetch_all(query)
+                SELECT id,
+                       brand,
+                       model,
+                       price_per_day
+                FROM cars
+                WHERE is_available = TRUE
+                ORDER BY id DESC
+                    LIMIT %s \
+                """
+        return self.fetchall(query, (limit,))
+
+
+    def count_available(self) -> int:
+        query = "SELECT COUNT(*) AS count FROM cars WHERE is_available = TRUE"
+        result = self.fetchone(query)
+        return result["count"] if result else 0
+
+    def count_rented(self) -> int:
+        query = "SELECT COUNT(*) AS count FROM cars WHERE is_available = FALSE"
+        result = self.fetchone(query)
+        return result["count"] if result else 0
 
     def get_by_id(self, car_id: int):
-        query = """
-            SELECT id, brand, model, manufacture_year, plate_number, color,
-                   price_per_day, status, created_at
-            FROM cars
-            WHERE id = %s
-        """
-        return self.fetch_one(query, (car_id,))
+        query = "SELECT * FROM cars WHERE id = %s"
+        return self.fetchone(query, (car_id,))
 
-    def create(self, brand: str, model: str, manufacture_year: int,
-               plate_number: str, color: str, price_per_day: float,
-               status: str = "available"):
-        query = """
-            INSERT INTO cars (
-                brand, model, manufacture_year, plate_number, color, price_per_day, status
-            )
-            VALUES (%s, %s, %s, %s, %s, %s, %s)
-            RETURNING id, brand, model, manufacture_year, plate_number,
-                      color, price_per_day, status, created_at
-        """
-        return self.fetch_one(
-            query,
-            (brand, model, manufacture_year, plate_number, color, price_per_day, status)
-        )
+    def set_unavailable(self, car_id):
+        query = "UPDATE cars SET is_available = FALSE WHERE id = %s"
+        self.execute(query, (car_id,))
 
-    def update(self, car_id: int, brand: str, model: str, manufacture_year: int,
-               plate_number: str, color: str, price_per_day: float, status: str):
-        query = """
-            UPDATE cars
-            SET brand = %s,
-                model = %s,
-                manufacture_year = %s,
-                plate_number = %s,
-                color = %s,
-                price_per_day = %s,
-                status = %s
-            WHERE id = %s
-        """
-        return self.execute(
-            query,
-            (brand, model, manufacture_year, plate_number, color, price_per_day, status, car_id)
-        )
-
-    def update_status(self, car_id: int, status: str):
-        query = """
-            UPDATE cars
-            SET status = %s
-            WHERE id = %s
-        """
-        return self.execute(query, (status, car_id))
-
-    def delete(self, car_id: int):
-        query = """
-            DELETE FROM cars
-            WHERE id = %s
-        """
-        return self.execute(query, (car_id,))
+    def set_available(self, car_id):
+        query = "UPDATE cars SET is_available = TRUE WHERE id = %s"
+        self.execute(query, (car_id,))

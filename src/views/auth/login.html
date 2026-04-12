@@ -1,27 +1,25 @@
-<!DOCTYPE html>
-<html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <title>Вхід</title>
-    <link rel="stylesheet" href="/static/style.css">
-</head>
-<body>
-    <div class="login-box card">
-        <h2>Вхід у систему</h2>
+{% extends "layouts/main.html" %}
 
-        {% if error %}
-            <p class="error">{{ error }}</p>
-        {% endif %}
+{% block content %}
+<div class="card" style="max-width: 420px; margin: 40px auto;">
+    <h1>Login</h1>
 
-        <form method="post" action="/login">
-            <label for="username">Логін</label>
-            <input type="text" id="username" name="username" required>
+    {% if error %}
+        <p style="color: #b91c1c;">{{ error }}</p>
+    {% endif %}
 
-            <label for="password">Пароль</label>
-            <input type="password" id="password" name="password" required>
+    <form method="post" action="/login">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" required>
 
-            <button type="submit" class="btn btn-primary">Увійти</button>
-        </form>
-    </div>
-</body>
-</html>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p>
+        Немає акаунта? <a href="/register">Зареєструватися</a>
+    </p>
+</div>
+{% endblock %}

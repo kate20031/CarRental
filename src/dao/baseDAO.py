@@ -1,45 +1,45 @@
-from src.dao.db import get_connection
-from src.core.logger.logger import logger
+import psycopg2
+import psycopg2.extras
 
 
 class BaseDAO:
 
-    def fetch_all(self, query: str, params=None):
-        if params is None:
-            params = ()
+    def get_connection(self):
+        return psycopg2.connect(
+            dbname="car_rental_db",
+            user="postgres",
+            password="1234",
+            host="localhost"
+        )
 
-        try:
-            with get_connection() as connection:
-                with connection.cursor() as cursor:
-                    cursor.execute(query, params)
-                    return cursor.fetchall()
-        except Exception as error:
-            logger.error(f"fetch_all error: {str(error)} | query={query}")
-            raise
+    def fetchall(self, query, params=None):
+        conn = self.get_connection()
+        cursor = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
 
-    def fetch_one(self, query: str, params=None):
-        if params is None:
-            params = ()
+        cursor.execute(query, params or ())
+        result = cursor.fetchall()
 
-        try:
-            with get_connection() as connection:
-                with connection.cursor() as cursor:
-                    cursor.execute(query, params)
-                    return cursor.fetchone()
-        except Exception as error:
-            logger.error(f"fetch_one error: {str(error)} | query={query}")
-            raise
+        cursor.close()
+        conn.close()
+        return result
 
-    def execute(self, query: str, params=None):
-        if params is None:
-            params = ()
+    def fetchone(self, query, params=None):
+        conn = self.get_connection()
+        cursor = conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor)
 
-        try:
-            with get_connection() as connection:
-                with connection.cursor() as cursor:
-                    cursor.execute(query, params)
-                    connection.commit()
-                    return True
-        except Exception as error:
-            logger.error(f"execute error: {str(error)} | query={query}")
-            raise
+        cursor.execute(query, params or ())
+        result = cursor.fetchone()
+
+        cursor.close()
+        conn.close()
+        return result
+
+    def execute(self, query, params=None):
+        conn = self.get_connection()
+        cursor = conn.cursor()
+
+        cursor.execute(query, params or ())
+        conn.commit()
+
+        cursor.close()
+        conn.close()

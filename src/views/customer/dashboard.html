@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Client Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!--  Sidebar -->
+    <aside class="sidebar">
+        <h2>CarRental</h2>
+        <nav>
+            <a href="/client/dashboard" class="active">Dashboard</a>
+            <a href="/orders">Мої замовлення</a>
+            <a href="/logout">Вийти</a>
+        </nav>
+    </aside>
+
+    <!--  Main -->
+    <main class="main">
+
+        <!--  Error -->
+        {% if error %}
+        <div class="alert error">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        <!-- 🟢 Success -->
+        {% if success %}
+        <div class="alert success">
+            {{ success }}
+        </div>
+        {% endif %}
+
+        <!-- Header -->
+        <div class="header">
+            <h1> {{ user.full_name or user.username }}</h1>
+            <span class="role">Client</span>
+        </div>
+
+        <!--  Stats -->
+        <div class="stats">
+            <div class="card">
+                <h3>{{ active_orders|length }}</h3>
+                <p>Активні замовлення</p>
+            </div>
+
+            <div class="card">
+                <h3>{{ available_cars|length }}</h3>
+                <p>Доступні авто</p>
+            </div>
+        </div>
+
+        <!--  МОЇ ЗАМОВЛЕННЯ -->
+        <section class="block">
+            <div class="block-header">
+                <h2>📦 Мої замовлення</h2>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Авто</th>
+                            <th>Період</th>
+                            <th>Сума</th>
+                            <th>Статус</th>
+                            <th>Дії</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for order in active_orders %}
+                        <tr>
+                            <td>#{{ order.id }}</td>
+
+                            <td>
+                                {{ order.brand }} {{ order.model }}<br>
+                                <small>{{ order.plate_number }}</small>
+                            </td>
+
+                            <td>
+                                {{ order.rent_start }} → {{ order.rent_end }}
+                            </td>
+
+                            <td>
+                                {{ order.total_amount }} ₴
+                            </td>
+
+                            <td>
+                                <span class="badge badge-{{ order.order_status }}">
+                                    {{ order.order_status }}
+                                </span>
+                            </td>
+
+                            <td>
+
+                            {% if order.order_status == 'approved' and order.payment_status == 'unpaid' %}
+                                <form method="POST" action="/orders/pay">
+                                    <input type="hidden" name="order_id" value="{{ order.id }}">
+                                    <button class="btn btn-success">💳 Оплатити</button>
+                                </form>
+                            {% elif order.payment_status == 'paid' %}
+                                <span class="badge badge-success">Оплачено</span>
+                            {% endif %}
+
+                                <!-- Очікує -->
+                                {% if order.order_status == 'pending' %}
+                                    <span class="text-muted">Очікує підтвердження</span>
+                                {% endif %}
+
+                                <!--  Відхилено -->
+                                {% if order.order_status == 'rejected' %}
+                                    <span class="text-danger">
+                                        Відхилено<br>
+                                        {{ order.rejection_reason }}
+                                    </span>
+                                {% endif %}
+
+                                <!-- Активна -->
+                                {% if order.order_status == 'active' %}
+                                    <span class="text-success">Оренда активна</span>
+                                {% endif %}
+
+                                <!--  Завершено -->
+                                {% if order.order_status == 'completed' %}
+                                    <span class="text-muted">Завершено</span>
+                                {% endif %}
+
+                            </td>
+                        </tr>
+                        {% else %}
+                        <tr>
+                            <td colspan="6" class="empty">Немає замовлень</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ДОСТУПНІ АВТО -->
+        <section class="block">
+            <div class="block-header">
+                <h2>Доступні авто</h2>
+            </div>
+
+            <div class="cars-grid">
+                {% for car in available_cars %}
+                <div class="car-card">
+
+                    <div class="car-info">
+                        <h3>{{ car.brand }} {{ car.model }}</h3>
+                        <p>{{ car.plate_number }}</p>
+                        <p class="price">{{ car.price_per_day }} ₴ / день</p>
+                    </div>
+
+                    <!-- ФОРМА ЗАМОВЛЕННЯ -->
+                    <form method="POST" action="/orders/create">
+
+                        <input type="hidden" name="car_id" value="{{ car.id }}">
+
+                        <label>З:</label>
+                        <input type="date" name="rent_start" required>
+
+                        <label>По:</label>
+                        <input type="date" name="rent_end" required>
+
+                        <button type="submit" class="btn btn-primary">
+                            Орендувати
+                        </button>
+
+                    </form>
+
+                </div>
+                {% else %}
+                <p class="empty">Немає доступних авто</p>
+                {% endfor %}
+            </div>
+        </section>
+
+    </main>
+</div>
+
+</body>
+</html>

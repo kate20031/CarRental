@@ -3,5 +3,5 @@ DB_CONFIG = {
     "port": 5432,
     "dbname": "car_rental_db",
     "user": "postgres",
-    "password": 1234
+    "password": "1234"
 }

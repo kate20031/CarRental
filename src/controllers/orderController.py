@@ -1,13 +1,14 @@
-from src.core.mvc.controllerBase import ControllerBase
-from src.services.orderService import OrderService
 from src.core.logger.logger import logger
+
+
+from src.core.mvc.controllerBase import ControllerBase
 
 
 class OrderController(ControllerBase):
 
-    def __init__(self):
+    def __init__(self, order_service):
         super().__init__()
-        self.order_service = OrderService()
+        self.order_service = order_service
 
     def create_page(self, request):
         car_id = int(request.get("query", {}).get("car_id"))
@@ -18,20 +19,35 @@ class OrderController(ControllerBase):
         })
 
     def create(self, request):
-        data = request.get("data", {})
         user = request.get("user")
+        data = request.get("data", {})
 
-        self.order_service.create_order(
-            user["id"],
-            int(data.get("car_id")),
-            data.get("passport_data"),
-            data.get("rental_start"),
-            data.get("rental_end")
-        )
+        car_id = int(data.get("car_id"))
+        rent_start = data.get("rent_start")
+        rent_end = data.get("rent_end")
 
-        logger.info(f"Order created by user {user['id']}")
+        try:
+            self.order_service.create_order(
+                user["id"],
+                car_id,
+                user.get("full_name") or user["username"],
+                user.get("passport_data"),
+                rent_start,
+                rent_end
+            )
 
-        return self.redirect("/orders/my")
+            return self.redirect("/client/dashboard")
+
+        except Exception as e:
+            active_orders = self.order_service.get_active_orders_by_user(user["id"])
+            available_cars = self.order_service.car_dao.find_available()
+
+            return self.render("customer/dashboard.html", {
+                "user": user,
+                "active_orders": active_orders,
+                "available_cars": available_cars,
+                "error": str(e)
+            })
 
     def my_orders(self, request):
         user = request.get("user")

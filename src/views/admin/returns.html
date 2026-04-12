@@ -7,8 +7,14 @@
     <h2>Реєстрація повернення автомобіля</h2>
 
     <form method="post" action="/admin/returns/create">
-        <label for="order_id">ID замовлення</label>
-        <input type="number" id="order_id" name="order_id" required>
+        <label>ID замовлення</label>
+        <select name="order_id" required>
+            {% for order in orders %}
+                <option value="{{ order.id }}">
+                    #{{ order.id }} — {{ order.username }} — {{ order.brand }} {{ order.model }}
+                </option>
+            {% endfor %}
+        </select>
 
         <label for="fuel_level">Рівень пального</label>
         <input type="text" id="fuel_level" name="fuel_level">

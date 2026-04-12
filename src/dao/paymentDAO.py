@@ -6,7 +6,6 @@ class PaymentDAO(BaseDAO):
     def get_all(self):
         query = """
             SELECT id, order_id, amount, payment_method, payment_status, paid_at
-            FROM payments
             ORDER BY paid_at DESC
         """
         return self.fetch_all(query)

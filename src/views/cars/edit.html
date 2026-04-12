@@ -29,11 +29,33 @@
 
         <label for="status">Статус</label>
         <select id="status" name="status" required>
-            <option value="available" {% if car.status == 'available' %}selected{% endif %}>available</option>
-            <option value="reserved" {% if car.status == 'reserved' %}selected{% endif %}>reserved</option>
-            <option value="rented" {% if car.status == 'rented' %}selected{% endif %}>rented</option>
-            <option value="maintenance" {% if car.status == 'maintenance' %}selected{% endif %}>maintenance</option>
+            {% if car.status == "available" %}
+                <option value="available" selected>available</option>
+            {% else %}
+                <option value="available">available</option>
+            {% endif %}
+
+            {% if car.status == "reserved" %}
+                <option value="reserved" selected>reserved</option>
+            {% else %}
+                <option value="reserved">reserved</option>
+            {% endif %}
+
+            {% if car.status == "rented" %}
+                <option value="rented" selected>rented</option>
+            {% else %}
+                <option value="rented">rented</option>
+            {% endif %}
+
+            {% if car.status == "maintenance" %}
+                <option value="maintenance" selected>maintenance</option>
+            {% else %}
+                <option value="maintenance">maintenance</option>
+            {% endif %}
         </select>
+
+        <label for="image_url">Фото (URL)</label>
+        <input type="text" id="image_url" name="image_url" value="{{ car.image_url }}">
 
         <button type="submit" class="btn btn-success">Оновити</button>
     </form>

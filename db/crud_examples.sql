@@ -1,257 +1,113 @@
--- =========================================
--- USERS CRUD
--- =========================================
-
+-- =========================
 -- CREATE
-INSERT INTO users (username, password_hash, full_name, role)
-VALUES ('new_client', 'some_hash', 'Test Client', 'client');
+-- =========================
 
--- READ
-SELECT id, username, full_name, role, created_at
-FROM users
-ORDER BY id;
+INSERT INTO users (username, password_hash, role)
+VALUES (
+    'client3',
+    '03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4',
+    'client'
+);
 
-SELECT id, username, full_name, role
-FROM users
-WHERE username = 'admin';
+INSERT INTO cars (brand, model, plate_number, price_per_day, is_available)
+VALUES ('Audi', 'A6', 'AX2020PP', 1800.00, TRUE);
 
--- UPDATE
-UPDATE users
-SET full_name = 'Updated Client Name'
-WHERE username = 'new_client';
-
--- DELETE
-DELETE FROM users
-WHERE username = 'new_client';
-
-
--- =========================================
--- CARS CRUD
--- =========================================
-
--- CREATE
-INSERT INTO cars (brand, model, manufacture_year, plate_number, color, price_per_day, status)
-VALUES ('Ford', 'Focus', 2020, 'AX1111KK', 'Red', 1100.00, 'available');
-
--- READ
-SELECT id, brand, model, manufacture_year, plate_number, color, price_per_day, status
-FROM cars
-ORDER BY id;
-
-SELECT *
-FROM cars
-WHERE status = 'available';
-
-SELECT *
-FROM cars
-WHERE id = 1;
-
--- UPDATE
-UPDATE cars
-SET status = 'reserved'
-WHERE id = 1;
-
-UPDATE cars
-SET price_per_day = 1350.00
-WHERE plate_number = 'AX1111KK';
-
--- DELETE
-DELETE FROM cars
-WHERE plate_number = 'AX1111KK';
-
-
--- =========================================
--- ORDERS CRUD
--- =========================================
-
--- CREATE
 INSERT INTO orders (
     user_id,
     car_id,
+    client_full_name,
     passport_data,
-    rental_start,
-    rental_end,
-    total_price,
-    status
+    rent_start,
+    rent_end,
+    total_amount,
+    payment_status,
+    order_status
 )
 VALUES (
     2,
-    1,
-    'Паспорт: ТТ112233, виданий Голосіївським РВ',
-    '2026-04-25',
-    '2026-04-28',
-    3600.00,
+    5,
+    'Ivan Petrenko',
+    'AA444444',
+    '2026-05-01',
+    '2026-05-03',
+    7500.00,
+    'unpaid',
     'pending'
 );
 
+-- =========================
 -- READ
-SELECT *
-FROM orders
-ORDER BY id;
+-- =========================
 
-SELECT *
-FROM orders
-WHERE user_id = 2
-ORDER BY created_at DESC;
+SELECT * FROM users ORDER BY id;
 
-SELECT *
-FROM orders
-WHERE status = 'pending';
+SELECT * FROM cars ORDER BY id;
 
--- UPDATE: approve order
-UPDATE orders
-SET status = 'approved',
-    rejection_reason = NULL
-WHERE id = 1;
+SELECT * FROM cars WHERE is_available = TRUE ORDER BY id;
 
--- UPDATE: reject order
-UPDATE orders
-SET status = 'rejected',
-    rejection_reason = 'Недостатньо документів'
-WHERE id = 1;
-
--- UPDATE: after payment
-UPDATE orders
-SET status = 'paid'
-WHERE id = 1;
-
--- UPDATE: after car issued to client
-UPDATE orders
-SET status = 'active'
-WHERE id = 1;
-
--- UPDATE: after return
-UPDATE orders
-SET status = 'returned'
-WHERE id = 1;
-
--- DELETE
-DELETE FROM orders
-WHERE id = 9999;
-
-
--- =========================================
--- PAYMENTS CRUD
--- =========================================
-
--- CREATE
-INSERT INTO payments (order_id, amount, payment_method, payment_status)
-VALUES (1, 2400.00, 'card', 'paid');
-
--- READ
-SELECT *
-FROM payments
-ORDER BY id;
-
-SELECT *
-FROM payments
-WHERE order_id = 1;
-
--- UPDATE
-UPDATE payments
-SET payment_status = 'refunded'
-WHERE id = 1;
-
--- DELETE
-DELETE FROM payments
-WHERE id = 9999;
-
-
--- =========================================
--- RETURNS CRUD
--- =========================================
-
--- CREATE
-INSERT INTO returns (order_id, fuel_level, mileage, notes)
-VALUES (1, 'half', 60500, 'Повернення без зауважень');
-
--- READ
-SELECT *
-FROM returns
-ORDER BY id;
-
-SELECT *
-FROM returns
-WHERE order_id = 1;
-
--- UPDATE
-UPDATE returns
-SET notes = 'Повернення із незначним забрудненням салону'
-WHERE order_id = 1;
-
--- DELETE
-DELETE FROM returns
-WHERE id = 9999;
-
-
--- =========================================
--- DAMAGE INVOICES CRUD
--- =========================================
-
--- CREATE
-INSERT INTO damage_invoices (order_id, description, repair_cost, invoice_status)
-VALUES (1, 'Тріщина на лобовому склі', 7500.00, 'unpaid');
-
--- READ
-SELECT *
-FROM damage_invoices
-ORDER BY id;
-
-SELECT *
-FROM damage_invoices
-WHERE order_id = 1;
-
--- UPDATE
-UPDATE damage_invoices
-SET invoice_status = 'paid'
-WHERE id = 1;
-
-UPDATE damage_invoices
-SET repair_cost = 8000.00
-WHERE id = 1;
-
--- DELETE
-DELETE FROM damage_invoices
-WHERE id = 9999;
-
-
--- =========================================
--- USEFUL BUSINESS QUERIES
--- =========================================
-
--- Список доступних автомобілів
-SELECT id, brand, model, manufacture_year, plate_number, color, price_per_day
-FROM cars
-WHERE status = 'available'
-ORDER BY brand, model;
-
--- Усі замовлення з іменами клієнтів і автомобілями
 SELECT
-    o.id AS order_id,
-    u.full_name AS client_name,
+    o.id,
     u.username,
+    o.client_full_name,
     c.brand,
     c.model,
     c.plate_number,
-    o.rental_start,
-    o.rental_end,
-    o.total_price,
-    o.status,
-    o.rejection_reason,
-    o.created_at
+    o.passport_data,
+    o.rent_start,
+    o.rent_end,
+    o.total_amount,
+    o.payment_status,
+    o.order_status,
+    COALESCE(o.rejection_reason, '-') AS rejection_reason,
+    COALESCE(o.damage_info, '-') AS damage_info,
+    o.repair_bill
 FROM orders o
 JOIN users u ON o.user_id = u.id
 JOIN cars c ON o.car_id = c.id
-ORDER BY o.created_at DESC;
+ORDER BY o.id;
 
--- Усі неоплачені рахунки за пошкодження
-SELECT
-    di.id,
-    di.order_id,
-    di.description,
-    di.repair_cost,
-    di.invoice_status,
-    di.issued_at
-FROM damage_invoices di
-WHERE di.invoice_status = 'unpaid'
-ORDER BY di.issued_at DESC;
+-- =========================
+-- UPDATE
+-- =========================
+
+-- approve and mark as paid
+UPDATE orders
+SET order_status = 'approved',
+    payment_status = 'paid'
+WHERE id = 1;
+
+-- reject with reason
+UPDATE orders
+SET order_status = 'rejected',
+    rejection_reason = 'Документи не пройшли перевірку'
+WHERE id = 3;
+
+-- return car with damage and repair bill
+UPDATE orders
+SET order_status = 'returned',
+    damage_info = 'Тріщина на фарі',
+    repair_bill = 2500.00
+WHERE id = 2;
+
+-- mark car unavailable
+UPDATE cars
+SET is_available = FALSE
+WHERE id = 5;
+
+-- mark car available
+UPDATE cars
+SET is_available = TRUE
+WHERE id = 4;
+
+-- change user role
+UPDATE users
+SET role = 'admin'
+WHERE username = 'client3';
+
+-- =========================
+-- DELETE
+-- =========================
+
+DELETE FROM orders WHERE id = 999;
+DELETE FROM cars WHERE id = 999;
+DELETE FROM users WHERE id = 999;

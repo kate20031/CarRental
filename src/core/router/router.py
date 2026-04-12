@@ -1,5 +1,7 @@
 from urllib.parse import urlparse, parse_qs
 
+from src.core.logger.logger import logger
+
 
 class Router:
     def __init__(self, router_table):
@@ -20,9 +22,19 @@ class Router:
         request["path"] = clean_path
         request["query"] = query
 
+
+        session = request.get("session")
+        if session:
+            role = session.get("role", "unknown")
+            username = session.get("username", "unknown")
+            logger.info(f"{role}:{username} {method} {clean_path}")
+        else:
+            logger.info(f"guest {method} {clean_path}")
+
         route = self.router_table.get(method, clean_path)
 
         if not route:
+            logger.warning(f"Route not found: {method} {clean_path}")
             return self.not_found()
 
         middlewares = route.get("middlewares", [])

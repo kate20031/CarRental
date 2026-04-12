@@ -4,10 +4,9 @@ from src.core.logger.logger import logger
 
 
 class AdminController(ControllerBase):
-
-    def __init__(self):
-        super().__init__()
-        self.admin_service = AdminService()
+    def __init__(self, admin_service, view_engine):
+        self.admin_service = admin_service
+        self.view_engine = view_engine
 
     def orders(self, request):
         orders = self.admin_service.get_all_orders()
@@ -39,6 +38,7 @@ class AdminController(ControllerBase):
 
     def returns(self, request):
         returns = self.admin_service.get_returns()
+        orders = self.admin_service.get_all_orders()
 
         return self.render("admin/returns.html", {
             "returns": returns
@@ -58,9 +58,11 @@ class AdminController(ControllerBase):
 
     def damages(self, request):
         damages = self.admin_service.get_damages()
+        orders = self.admin_service.get_all_orders()
 
         return self.render("admin/damages.html", {
-            "damages": damages
+            "damages": damages,
+            "orders": orders
         })
 
     def create_damage(self, request):

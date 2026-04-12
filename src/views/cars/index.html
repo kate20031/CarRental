@@ -19,34 +19,51 @@
                     <th>Ціна/день</th>
                     <th>Статус</th>
                     <th>Дії</th>
+                    <th>Фото</th>
                 </tr>
             </thead>
             <tbody>
                 {% for car in cars %}
-                    <tr>
-                        <td>{{ car.id }}</td>
-                        <td>{{ car.brand }}</td>
-                        <td>{{ car.model }}</td>
-                        <td>{{ car.manufacture_year }}</td>
-                        <td>{{ car.plate_number }}</td>
-                        <td>{{ car.color }}</td>
-                        <td>{{ car.price_per_day }}</td>
-                        <td>{{ car.status }}</td>
-                        <td>
-                            {% if car.status == 'available' %}
-                                <a class="btn btn-primary" href="/orders/create?car_id={{ car.id }}">Орендувати</a>
-                            {% endif %}
+            <tr>
+                <td>{{ car.id }}</td>
 
-                            {% if user.role == 'admin' %}
-                                <a class="btn btn-success" href="/cars/edit?id={{ car.id }}">Редагувати</a>
+                <!-- Марка -->
+                <td>{{ car.brand }}</td>
 
-                                <form method="post" action="/cars/delete" style="display:inline;">
-                                    <input type="hidden" name="id" value="{{ car.id }}">
-                                    <button type="submit" class="btn btn-danger">Видалити</button>
-                                </form>
-                            {% endif %}
-                        </td>
-                    </tr>
+                <!-- Модель -->
+                <td>{{ car.model }}</td>
+
+                <td>{{ car.manufacture_year }}</td>
+                <td>{{ car.plate_number }}</td>
+                <td>{{ car.color }}</td>
+                <td>{{ car.price_per_day }}</td>
+                <td>{{ car.status }}</td>
+
+                <!-- Дії -->
+                <td>
+                    {% if car.status == 'available' %}
+                        <a class="btn btn-primary" href="/orders/create?car_id={{ car.id }}">Орендувати</a>
+                    {% endif %}
+
+                    {% if user.role == 'admin' %}
+                        <a class="btn btn-success" href="/cars/edit?id={{ car.id }}">Редагувати</a>
+
+                        <form method="post" action="/cars/delete" style="display:inline;">
+                            <input type="hidden" name="id" value="{{ car.id }}">
+                            <button type="submit" class="btn btn-danger">Видалити</button>
+                        </form>
+                    {% endif %}
+                </td>
+
+                <!-- Фото -->
+                <td>
+                    {% if car.image_url %}
+                        <img src="{{ car.image_url }}" style="width: 250px; border-radius: 10px;">
+                    {% else %}
+                        Немає
+                    {% endif %}
+                </td>
+            </tr>
                 {% endfor %}
             </tbody>
         </table>

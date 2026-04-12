@@ -1,93 +1,75 @@
 from datetime import datetime
 
-from src.dao.orderDAO import OrderDAO
-from src.dao.carDAO import CarDAO
-from src.dao.paymentDAO import PaymentDAO
-
 
 class OrderService:
-    def __init__(self):
-        self.order_dao = OrderDAO()
-        self.car_dao = CarDAO()
-        self.payment_dao = PaymentDAO()
 
-    @staticmethod
-    def calculate_total_price(price_per_day: float, rental_start: str, rental_end: str) -> float:
-        start_date = datetime.strptime(rental_start, "%Y-%m-%d").date()
-        end_date = datetime.strptime(rental_end, "%Y-%m-%d").date()
+    def __init__(self, order_dao, car_dao):
+        self.order_dao = order_dao
+        self.car_dao = car_dao
 
-        if end_date < start_date:
-            raise ValueError("Rental end date cannot be earlier than rental start date")
 
-        days = (end_date - start_date).days + 1
-        return round(days * float(price_per_day), 2)
+    # ======================
+    # CREATE ORDER
+    # ======================
+    def create_order(self, user_id, car_id, full_name, passport_data, rent_start, rent_end):
 
-    def create_order(
-        self,
-        user_id: int,
-        car_id: int,
-        passport_data: str,
-        rental_start: str,
-        rental_end: str
-    ):
-        if not passport_data:
-            raise ValueError("Passport data is required")
+        # 🔥 перетворення дат (якщо приходять як строки)
+        if isinstance(rent_start, str):
+            rent_start = datetime.strptime(rent_start, "%Y-%m-%d").date()
+        if isinstance(rent_end, str):
+            rent_end = datetime.strptime(rent_end, "%Y-%m-%d").date()
+
+        if rent_start > rent_end:
+            raise Exception("Дата початку не може бути більше дати кінця")
+
+        # 🔥 перевірка конфліктів
+        conflicts = self.order_dao.find_conflicts(car_id, rent_start, rent_end)
+        if conflicts:
+            raise Exception("Авто вже зайняте на ці дати")
 
         car = self.car_dao.get_by_id(car_id)
-
         if not car:
-            raise ValueError("Car not found")
+            raise Exception("Авто не знайдено")
 
-        if car["status"] != "available":
-            raise ValueError("Car is not available")
+        days = (rent_end - rent_start).days + 1
+        total = days * car["price_per_day"]
 
-        total_price = self.calculate_total_price(
-            car["price_per_day"],
-            rental_start,
-            rental_end
+        self.order_dao.create(
+            user_id,
+            car_id,
+            full_name,
+            passport_data,
+            rent_start,
+            rent_end,
+            total
         )
 
-        order = self.order_dao.create(
-            user_id=user_id,
-            car_id=car_id,
-            passport_data=passport_data,
-            rental_start=rental_start,
-            rental_end=rental_end,
-            total_price=total_price,
-            status="pending"
-        )
 
-        self.car_dao.update_status(car_id, "reserved")
+    # ======================
+    # USER ORDERS
+    # ======================
+    def get_active_orders_by_user(self, user_id):
+        return self.order_dao.find_active_by_user(user_id)
 
-        return order
 
-    def get_user_orders(self, user_id: int):
-        return self.order_dao.get_by_user_id(user_id)
+    def get_user_orders(self, user_id):
+        return self.order_dao.find_by_user(user_id)
 
-    def get_order(self, order_id: int):
-        return self.order_dao.get_by_id(order_id)
 
-    def pay_order(self, order_id: int):
+    # ======================
+    # PAYMENT
+    # ======================
+    def pay_order(self, order_id):
         order = self.order_dao.get_by_id(order_id)
 
         if not order:
-            raise ValueError("Order not found")
+            raise Exception("Замовлення не знайдено")
 
-        if order["status"] not in ["approved", "paid"]:
-            raise ValueError("Only approved orders can be paid")
+        if order["payment_status"] == "paid":
+            raise Exception("Вже оплачено")
 
-        existing_payments = self.payment_dao.get_by_order_id(order_id)
-        if existing_payments:
-            return existing_payments[0]
+        if order["order_status"] != "approved":
+            raise Exception("Можна оплатити тільки підтверджене замовлення")
 
-        payment = self.payment_dao.create(
-            order_id=order_id,
-            amount=order["total_price"],
-            payment_method="card",
-            payment_status="paid"
-        )
-
-        self.order_dao.update_status(order_id, "paid")
-        self.car_dao.update_status(order["car_id"], "rented")
-
-        return payment
+        # 🔥 ТУТ ГОЛОВНЕ — тільки payment_status
+        self.order_dao.mark_as_paid(order_id)

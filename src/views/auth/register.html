@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація</title>
+</head>
+<body>
+
+<h1>Реєстрація</h1>
+
+{% if error %}
+    <div style="color: red; font-weight: bold; margin-bottom: 10px;">
+        {{ error }}
+    </div>
+{% endif %}
+
+<form method="POST" action="/register">
+    <input type="text" name="username" placeholder="Логін"><br><br>
+    <input type="password" name="password" placeholder="Пароль"><br><br>
+    <input type="text" name="passport_data" placeholder="Паспорт"><br><br>
+    <input type="text" name="full_name" placeholder="ПІБ" required>
+
+    <button type="submit">Зареєструватись</button>
+</form>
+
+<a href="/login">Вже є акаунт? Увійти</a>
+
+</body>
+</html>

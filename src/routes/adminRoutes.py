@@ -4,14 +4,7 @@ from src.middlewares.guardMiddleware import GuardMiddleware
 from src.middlewares.roleMiddleware import RoleMiddleware
 
 
-def register_admin_routes(router_table):
-    admin_controller = AdminController()
-
-    auth_middleware = AuthMiddleware()
-    guard_middleware = GuardMiddleware()
-    admin_middleware = RoleMiddleware("admin")
-
-    middlewares = [auth_middleware, guard_middleware, admin_middleware]
+def register_admin_routes(router_table, admin_controller, middlewares):
 
     router_table.add(
         "GET",

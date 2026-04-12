@@ -22,37 +22,97 @@
                     <th>Дії</th>
                 </tr>
             </thead>
+
             <tbody>
                 {% for order in orders %}
-                    <tr>
-                        <td>{{ order.id }}</td>
-                        <td>{{ order.user_full_name }}</td>
-                        <td>{{ order.username }}</td>
-                        <td>{{ order.brand }} {{ order.model }}</td>
-                        <td>{{ order.plate_number }}</td>
-                        <td>{{ order.rental_start }} - {{ order.rental_end }}</td>
-                        <td>{{ order.total_price }}</td>
-                        <td>{{ order.status }}</td>
-                        <td>{{ order.rejection_reason or '-' }}</td>
-                        <td>
-                            {% if order.status == 'pending' %}
-                                <form method="post" action="/admin/orders/approve" style="display:inline;">
-                                    <input type="hidden" name="order_id" value="{{ order.id }}">
-                                    <button type="submit" class="btn btn-success">Підтвердити</button>
-                                </form>
+                <tr>
+                    <td>#{{ order.id }}</td>
 
-                                <form method="post" action="/admin/orders/reject" style="display:inline;">
-                                    <input type="hidden" name="order_id" value="{{ order.id }}">
-                                    <input type="text" name="reason" placeholder="Причина відмови" required>
-                                    <button type="submit" class="btn btn-danger">Відхилити</button>
-                                </form>
-                            {% else %}
-                                -
-                            {% endif %}
-                        </td>
-                    </tr>
+                    <!-- 🔥 ПІБ -->
+                    <td>
+                        {{ order.client_full_name or '—' }}
+                    </td>
+
+                    <!-- 🔥 логін -->
+                    <td>{{ order.username }}</td>
+
+                    <!-- 🔥 авто -->
+                    <td>
+                        {{ order.brand }} {{ order.model }}
+                    </td>
+
+                    <td>{{ order.plate_number }}</td>
+
+                    <!-- 🔥 період -->
+                    <td>
+                        {{ order.rent_start }} → {{ order.rent_end }}
+                    </td>
+
+                    <!-- 💰 -->
+                    <td>{{ order.total_amount }} ₴</td>
+
+                    <!-- 🔥 статус -->
+                    <td>
+                        <span class="badge badge-{{ order.order_status }}">
+                            {{ order.order_status }}
+                        </span>
+                    </td>
+
+                    <!-- ❌ причина -->
+                    <td>
+                        {% if order.order_status == 'rejected' %}
+                            {{ order.rejection_reason }}
+                        {% else %}
+                            -
+                        {% endif %}
+                    </td>
+
+                    <!-- ⚙️ ДІЇ -->
+                    <td>
+
+                        {% if order.order_status == 'pending' %}
+
+                            <!-- ✅ approve -->
+                            <form method="post" action="/admin/orders/approve" style="display:inline;">
+                                <input type="hidden" name="order_id" value="{{ order.id }}">
+                                <button class="btn btn-success">
+                                    ✔ Підтвердити
+                                </button>
+                            </form>
+
+                            <!-- ❌ reject -->
+                            <form method="post" action="/admin/orders/reject" style="display:inline;">
+                                <input type="hidden" name="order_id" value="{{ order.id }}">
+                                <input type="text" name="reason" placeholder="Причина" required>
+                                <button class="btn btn-danger">
+                                    ✖ Відхилити
+                                </button>
+                            </form>
+
+                        {% elif order.order_status == 'approved' %}
+                            <span class="text-success">Очікує оплату</span>
+
+                        {% elif order.order_status == 'paid' %}
+                            <span class="text-primary">Оплачено</span>
+
+                        {% elif order.order_status == 'active' %}
+                            <span class="text-success">Оренда активна</span>
+
+                        {% elif order.order_status == 'completed' %}
+                            <span class="text-muted">Завершено</span>
+
+                        {% elif order.order_status == 'rejected' %}
+                            <span class="text-danger">Відхилено</span>
+
+                        {% else %}
+                            -
+                        {% endif %}
+
+                    </td>
+                </tr>
                 {% endfor %}
             </tbody>
+
         </table>
     {% else %}
         <p>Замовлення відсутні.</p>

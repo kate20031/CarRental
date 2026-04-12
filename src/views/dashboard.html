@@ -3,6 +3,20 @@
 {% block title %}Dashboard{% endblock %}
 
 {% block content %}
+
+{% if error %}
+    <div style="
+        background: #ffe6e6;
+        color: #cc0000;
+        padding: 12px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        font-weight: bold;
+    ">
+         {{ error }}
+    </div>
+{% endif %}
+
 <div class="card">
     <h2>Головна сторінка</h2>
     <p>Вітаємо, <strong>{{ user.full_name }}</strong>!</p>

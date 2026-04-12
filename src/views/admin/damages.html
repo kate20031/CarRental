@@ -7,8 +7,16 @@
     <h2>Створення рахунку за пошкодження</h2>
 
     <form method="post" action="/admin/damages/create">
-        <label for="order_id">ID замовлення</label>
-        <input type="number" id="order_id" name="order_id" required>
+<!--        <label for="order_id">ID замовлення</label>-->
+<!--        <input type="number" id="order_id" name="order_id" required>-->
+        <label>ID замовлення</label>
+        <select name="order_id" required>
+            {% for order in orders %}
+                <option value="{{ order.id }}">
+                    #{{ order.id }} — {{ order.username }} — {{ order.brand }} {{ order.model }}
+                </option>
+            {% endfor %}
+        </select>
 
         <label for="description">Опис пошкодження</label>
         <input type="text" id="description" name="description" required>

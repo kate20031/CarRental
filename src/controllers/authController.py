@@ -1,45 +1,127 @@
-from src.core.mvc.controllerBase import ControllerBase
-from src.services.authService import AuthService
-from src.core.logger.logger import logger
+class AuthController:
+    def __init__(self, auth_service, session_manager, view_engine, logger=None):
+        self.auth_service = auth_service
+        self.session_manager = session_manager
+        self.view_engine = view_engine
+        self.logger = logger
 
+    def login_page(self, request: dict):
+        user = self.session_manager.get_user_from_request(request.get("headers", {}))
 
-class AuthController(ControllerBase):
+        if user:
+            redirect_to = "/admin/dashboard" if user["role"] == "admin" else "/client/dashboard"
+            return {
+                "status": 302,
+                "headers": {"Location": redirect_to},
+                "body": ""
+            }
 
-    def __init__(self):
-        super().__init__()
-        self.auth_service = AuthService()
+        html = self.view_engine.render("auth/login.html", {
+            "title": "Login",
+            "user": None,
+            "error": None
+        })
 
-    def login_page(self, request):
-        return self.render("auth/login.html")
+        return {
+            "status": 200,
+            "headers": {"Content-Type": "text/html; charset=utf-8"},
+            "body": html
+        }
 
-    def login(self, request):
+    def login(self, request: dict):
         data = request.get("data", {})
-        username = data.get("username")
-        password = data.get("password")
+        username = (data.get("username") or "").strip()
+        password = (data.get("password") or "").strip()
 
-        user = self.auth_service.authenticate(username, password)
+        user = self.auth_service.login(username, password)
 
         if not user:
-            logger.warning(f"Failed login attempt for username: {username}")
-            return self.render("auth/login.html", {"error": "Invalid credentials"})
+            html = self.view_engine.render("auth/login.html", {
+                "title": "Login",
+                "user": None,
+                "error": "Invalid username or password"
+            })
+            return {
+                "status": 401,
+                "headers": {"Content-Type": "text/html; charset=utf-8"},
+                "body": html
+            }
 
-        session_id = self.auth_service.create_session(user)
+        session_id = self.session_manager.create_session(user)
+        redirect_to = "/admin/dashboard" if user["role"] == "admin" else "/client/dashboard"
 
-        response = self.redirect("/dashboard")
-        response["headers"]["Set-Cookie"] = f"session_id={session_id}; Path=/; HttpOnly"
+        if self.logger:
+            self.logger.info(f"User '{user['username']}' with role '{user['role']}' logged in")
 
-        logger.info(f"User '{username}' logged in")
+        return {
+            "status": 302,
+            "headers": {
+                "Location": redirect_to,
+                "Set-Cookie": f"session_id={session_id}; Path=/; HttpOnly; SameSite=Lax"
+            },
+            "body": ""
+        }
 
-        return response
+    def logout(self, request: dict):
+        self.session_manager.destroy_session(request.get("headers", {}))
 
-    def logout(self, request):
-        cookies = request.get("cookies", {})
-        session_id = cookies.get("session_id")
+        return {
+            "status": 302,
+            "headers": {
+                "Location": "/login",
+                "Set-Cookie": "session_id=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0"
+            },
+            "body": ""
+        }
 
-        if session_id:
-            self.auth_service.destroy_session(session_id)
+    def register_page(self, request: dict):
+        html = self.view_engine.render("auth/register.html", {
+            "title": "Register",
+            "user": None,
+            "error": None
+        })
 
-        response = self.redirect("/login")
-        response["headers"]["Set-Cookie"] = "session_id=deleted; Path=/; Max-Age=0; HttpOnly"
+        return {
+            "status": 200,
+            "headers": {"Content-Type": "text/html; charset=utf-8"},
+            "body": html
+        }
 
-        return response
+    def register(self, request: dict):
+        data = request.get("data", {})
+
+        username = (data.get("username") or "").strip()
+        password = (data.get("password") or "").strip()
+        passport = (data.get("passport_data") or "").strip()
+        full_name = data.get("full_name")
+
+        if not username or not password or not passport:
+            html = self.view_engine.render("auth/register.html", {
+                "error": "Заповніть всі поля",
+                "user": None
+            })
+            return {
+                "status": 400,
+                "headers": {"Content-Type": "text/html"},
+                "body": html
+            }
+
+        try:
+            self.auth_service.register(username, password, passport, full_name)
+
+            return {
+                "status": 302,
+                "headers": {"Location": "/login"},
+                "body": ""
+            }
+
+        except Exception:
+            html = self.view_engine.render("auth/register.html", {
+                "error": "Такий користувач вже існує",
+                "user": None
+            })
+            return {
+                "status": 400,
+                "headers": {"Content-Type": "text/html"},
+                "body": html
+            }
