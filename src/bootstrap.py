@@ -23,7 +23,9 @@ from src.routes.authRoutes import register_auth_routes
 from src.routes.indexRoutes import register_index_routes
 from src.routes.dashboardRoutes import register_dashboard_routes
 from src.controllers.adminController import AdminController
-
+from src.controllers.damageController import DamageController
+from src.services.damageService import DamageService
+from src.routes.damageRoutes import register_damage_routes
 
 
 def build_application(router, logger):
@@ -40,6 +42,7 @@ def build_application(router, logger):
     car_service = CarService(car_dao)
     order_service = OrderService(order_dao, car_dao)
     admin_service = AdminService(car_dao, order_dao, return_dao, damage_invoice_dao)
+    damage_service = DamageService(damage_invoice_dao)
 
     auth_controller = AuthController(
         auth_service=auth_service,
@@ -79,9 +82,16 @@ def build_application(router, logger):
     register_admin_routes(router, admin_controller, admin_middlewares)
 
     order_controller = OrderController(order_service)
+    damage_controller = DamageController(damage_service)
     register_order_routes(
         router,
         order_controller,
+        [auth_middleware, client_role_middleware]
+    )
+
+    register_damage_routes(
+        router,
+        damage_controller,
         [auth_middleware, client_role_middleware]
     )
 

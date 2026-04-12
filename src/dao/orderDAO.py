@@ -145,3 +145,22 @@ class OrderDAO(BaseDAO):
             WHERE id = %s
         """
         self.execute(query, (order_id,))
+
+    def find_active_orders_for_return(self):
+        query = """
+                SELECT o.id,
+                       o.user_id,
+                       u.username,
+                       o.client_full_name,
+                       c.brand,
+                       c.model,
+                       c.plate_number,
+                       o.rent_start,
+                       o.rent_end
+                FROM orders o
+                         JOIN users u ON u.id = o.user_id
+                         JOIN cars c ON c.id = o.car_id
+                WHERE o.order_status = 'active'
+                ORDER BY o.id DESC \
+                """
+        return self.fetchall(query)

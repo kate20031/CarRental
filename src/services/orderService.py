@@ -22,7 +22,7 @@ class OrderService:
         if rent_start > rent_end:
             raise Exception("Дата початку не може бути більше дати кінця")
 
-        # 🔥 перевірка конфліктів
+
         conflicts = self.order_dao.find_conflicts(car_id, rent_start, rent_end)
         if conflicts:
             raise Exception("Авто вже зайняте на ці дати")
@@ -71,5 +71,5 @@ class OrderService:
         if order["order_status"] != "approved":
             raise Exception("Можна оплатити тільки підтверджене замовлення")
 
-        # 🔥 ТУТ ГОЛОВНЕ — тільки payment_status
         self.order_dao.mark_as_paid(order_id)
+        self.order_dao.update_status(order_id, "active")

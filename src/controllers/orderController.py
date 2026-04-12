@@ -75,4 +75,4 @@ class OrderController(ControllerBase):
 
         logger.info(f"Order {data.get('order_id')} paid")
 
-        return self.redirect("/orders/my")
+        return self.redirect("/client/dashboard")

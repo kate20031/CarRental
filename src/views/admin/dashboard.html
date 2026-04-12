@@ -1,68 +1,47 @@
 {% extends "layouts/main.html" %}
 
+{% block title %}Адмін — Dashboard{% endblock %}
+
 {% block content %}
-<div class="container">
-    <h1>Customer Dashboard</h1>
-    <p>Welcome, <strong>{{ user.username }}</strong></p>
 
-    <div class="dashboard-grid">
+<div class="dashboard">
+
+    <h1>Адмін панель</h1>
+
+    <!-- 🔷 СТАТИСТИКА -->
+    <div class="stats">
+
         <div class="card">
-            <h2>My active orders</h2>
-            {% if active_orders %}
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Car</th>
-                            <th>Status</th>
-                            <th>Start</th>
-                            <th>End</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {% for order in active_orders %}
-                        <tr>
-                            <td>{{ order.id }}</td>
-                            <td>{{ order.brand }} {{ order.model }}</td>
-                            <td>{{ order.status }}</td>
-                            <td>{{ order.start_date }}</td>
-                            <td>{{ order.end_date }}</td>
-                        </tr>
-                        {% endfor %}
-                    </tbody>
-                </table>
-            {% else %}
-                <p>No active orders.</p>
-            {% endif %}
+            <h3>{{ stats.total_cars }}</h3>
+            <p>Всього авто</p>
         </div>
 
         <div class="card">
-            <h2>Available cars</h2>
-            {% if available_cars %}
-                <table>
-                    <thead>
-                        <tr>
-                            <th>ID</th>
-                            <th>Car</th>
-                            <th>Year</th>
-                            <th>Price/day</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        {% for car in available_cars %}
-                        <tr>
-                            <td>{{ car.id }}</td>
-                            <td>{{ car.brand }} {{ car.model }}</td>
-                            <td>{{ car.year }}</td>
-                            <td>{{ car.price_per_day }}</td>
-                        </tr>
-                        {% endfor %}
-                    </tbody>
-                </table>
-            {% else %}
-                <p>No available cars at the moment.</p>
-            {% endif %}
+            <h3>{{ stats.available_cars }}</h3>
+            <p>Доступні авто</p>
         </div>
+
+        <div class="card">
+            <h3>{{ stats.pending_orders }}</h3>
+            <p>Очікують підтвердження</p>
+        </div>
+
+        <div class="card">
+            <h3>{{ stats.pending_returns }}</h3>
+            <p>Повернення</p>
+        </div>
+
+        <div class="card">
+            <h3>{{ stats.unpaid_damage_invoices }}</h3>
+            <p>Пошкодження (неоплачені)</p>
+        </div>
+
     </div>
+
+
+
+    </div>
+
 </div>
+
 {% endblock %}

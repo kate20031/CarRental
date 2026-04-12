@@ -71,3 +71,14 @@ INSERT INTO cars (brand, model, plate_number, price_per_day, is_available) VALUE
 
 ALTER TABLE users ADD COLUMN passport_data VARCHAR(150);
 ALTER TABLE users ADD COLUMN full_name VARCHAR(150);
+
+ALTER TABLE orders DROP CONSTRAINT orders_order_status_check;
+ALTER TABLE orders
+ADD CONSTRAINT orders_order_status_check
+CHECK (order_status IN (
+    'pending',
+    'approved',
+    'active',
+    'completed',
+    'rejected'
+));

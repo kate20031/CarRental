@@ -33,12 +33,16 @@ class DashboardController:
 
         active_orders = []
         available_cars = []
+        damages = []
 
         if self.order_service:
             active_orders = self.order_service.get_active_orders_by_user(user["id"])
 
         if self.car_service:
             available_cars = self.car_service.get_available_cars(limit=5)
+
+        if self.admin_service:
+            damages = self.admin_service.damage_invoice_dao.find_by_user(user["id"])
 
         error = request.get("session", {}).pop("error", None)
 
@@ -47,6 +51,7 @@ class DashboardController:
             "user": user,
             "active_orders": active_orders,
             "available_cars": available_cars,
+            "damages": damages,
             "error": error
         })
 
@@ -55,7 +60,6 @@ class DashboardController:
             "headers": {"Content-Type": "text/html; charset=utf-8"},
             "body": html
         }
-
     def admin_dashboard(self, request: dict):
         user = request.get("user") or request.get("session")
 

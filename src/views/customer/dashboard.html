@@ -9,40 +9,32 @@
 
 <div class="layout">
 
-    <!--  Sidebar -->
+        <!-- Sidebar -->
     <aside class="sidebar">
         <h2>CarRental</h2>
         <nav>
-            <a href="/client/dashboard" class="active">Dashboard</a>
-            <a href="/orders">Мої замовлення</a>
-            <a href="/logout">Вийти</a>
+            <a href="/logout" class="logout-btn">Вийти</a>
         </nav>
     </aside>
 
-    <!--  Main -->
+    <!-- Main -->
     <main class="main">
 
-        <!--  Error -->
         {% if error %}
-        <div class="alert error">
-            {{ error }}
-        </div>
+        <div class="alert error">{{ error }}</div>
         {% endif %}
 
-        <!-- 🟢 Success -->
         {% if success %}
-        <div class="alert success">
-            {{ success }}
-        </div>
+        <div class="alert success">{{ success }}</div>
         {% endif %}
 
         <!-- Header -->
         <div class="header">
-            <h1> {{ user.full_name or user.username }}</h1>
+            <h1>{{ user.full_name or user.username }}</h1>
             <span class="role">Client</span>
         </div>
 
-        <!--  Stats -->
+        <!-- Stats -->
         <div class="stats">
             <div class="card">
                 <h3>{{ active_orders|length }}</h3>
@@ -55,10 +47,10 @@
             </div>
         </div>
 
-        <!--  МОЇ ЗАМОВЛЕННЯ -->
+        <!-- Мої замовлення -->
         <section class="block">
             <div class="block-header">
-                <h2>📦 Мої замовлення</h2>
+                <h2> Мої замовлення</h2>
             </div>
 
             <div class="table-wrapper">
@@ -74,6 +66,7 @@
                         </tr>
                     </thead>
                     <tbody>
+
                         {% for order in active_orders %}
                         <tr>
                             <td>#{{ order.id }}</td>
@@ -87,9 +80,7 @@
                                 {{ order.rent_start }} → {{ order.rent_end }}
                             </td>
 
-                            <td>
-                                {{ order.total_amount }} ₴
-                            </td>
+                            <td>{{ order.total_amount }} ₴</td>
 
                             <td>
                                 <span class="badge badge-{{ order.order_status }}">
@@ -99,54 +90,115 @@
 
                             <td>
 
-                            {% if order.order_status == 'approved' and order.payment_status == 'unpaid' %}
-                                <form method="POST" action="/orders/pay">
-                                    <input type="hidden" name="order_id" value="{{ order.id }}">
-                                    <button class="btn btn-success">💳 Оплатити</button>
-                                </form>
-                            {% elif order.payment_status == 'paid' %}
-                                <span class="badge badge-success">Оплачено</span>
-                            {% endif %}
+                                <!-- 💳 ОПЛАТА -->
+                                {% if order.order_status == 'approved' and order.payment_status == 'unpaid' %}
+                                    <form method="POST" action="/orders/pay">
+                                        <input type="hidden" name="order_id" value="{{ order.id }}">
+                                        <button class="btn btn-success">💳 Оплатити</button>
+                                    </form>
 
-                                <!-- Очікує -->
-                                {% if order.order_status == 'pending' %}
-                                    <span class="text-muted">Очікує підтвердження</span>
+                                {% elif order.payment_status == 'paid' %}
+                                    <span class="badge badge-success">Оплачено</span>
                                 {% endif %}
 
-                                <!--  Відхилено -->
+                                <!-- pending -->
+                                {% if order.order_status == 'pending' %}
+                                    <div class="text-muted">Очікує підтвердження</div>
+                                {% endif %}
+
+                                <!-- rejected -->
                                 {% if order.order_status == 'rejected' %}
-                                    <span class="text-danger">
+                                    <div class="text-danger">
                                         Відхилено<br>
                                         {{ order.rejection_reason }}
-                                    </span>
+                                    </div>
                                 {% endif %}
 
-                                <!-- Активна -->
+                                <!-- active -->
                                 {% if order.order_status == 'active' %}
-                                    <span class="text-success">Оренда активна</span>
+                                    <div class="text-success">Оренда активна</div>
                                 {% endif %}
 
-                                <!--  Завершено -->
+                                <!-- completed -->
                                 {% if order.order_status == 'completed' %}
-                                    <span class="text-muted">Завершено</span>
+                                    <div class="text-muted">Завершено</div>
                                 {% endif %}
 
                             </td>
                         </tr>
+
                         {% else %}
                         <tr>
                             <td colspan="6" class="empty">Немає замовлень</td>
                         </tr>
                         {% endfor %}
+
                     </tbody>
                 </table>
             </div>
         </section>
 
-        <!-- ДОСТУПНІ АВТО -->
+        <!-- Пошкодження -->
+<section class="block">
+    <div class="block-header">
+        <h2> Пошкодження</h2>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Опис</th>
+                    <th>Сума</th>
+                    <th>Статус</th>
+                    <th>Дія</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                {% if damages %}
+                    {% for item in damages %}
+                    <tr>
+                        <td>#{{ item.id }}</td>
+                        <td>{{ item.description }}</td>
+                        <td>{{ item.repair_cost }} ₴</td>
+
+                        <td>
+                            {% if item.invoice_status == 'paid' %}
+                                <span class="badge badge-success">Оплачено</span>
+                            {% else %}
+                                <span class="badge badge-rejected">Не оплачено</span>
+                            {% endif %}
+                        </td>
+
+                        <td>
+                            {% if item.invoice_status == 'unpaid' %}
+                                <form method="POST" action="/damages/pay">
+                                    <input type="hidden" name="invoice_id" value="{{ item.id }}">
+                                    <button class="btn btn-danger">💳 Оплатити</button>
+                                </form>
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                {% else %}
+                    <tr>
+                        <td colspan="5" class="empty">Немає пошкоджень</td>
+                    </tr>
+                {% endif %}
+
+            </tbody>
+        </table>
+    </div>
+</section>
+
+        <!-- Доступні авто -->
         <section class="block">
             <div class="block-header">
-                <h2>Доступні авто</h2>
+                <h2> Доступні авто</h2>
             </div>
 
             <div class="cars-grid">
@@ -159,9 +211,7 @@
                         <p class="price">{{ car.price_per_day }} ₴ / день</p>
                     </div>
 
-                    <!-- ФОРМА ЗАМОВЛЕННЯ -->
                     <form method="POST" action="/orders/create">
-
                         <input type="hidden" name="car_id" value="{{ car.id }}">
 
                         <label>З:</label>
@@ -173,10 +223,10 @@
                         <button type="submit" class="btn btn-primary">
                             Орендувати
                         </button>
-
                     </form>
 
                 </div>
+
                 {% else %}
                 <p class="empty">Немає доступних авто</p>
                 {% endfor %}

@@ -3,31 +3,59 @@
 {% block title %}Адмін — Повернення{% endblock %}
 
 {% block content %}
+
 <div class="card">
     <h2>Реєстрація повернення автомобіля</h2>
 
     <form method="post" action="/admin/returns/create">
-        <label>ID замовлення</label>
+
+        <!-- ВИБІР ЗАМОВЛЕННЯ -->
+        <label>Замовлення</label>
         <select name="order_id" required>
-            {% for order in orders %}
-                <option value="{{ order.id }}">
-                    #{{ order.id }} — {{ order.username }} — {{ order.brand }} {{ order.model }}
+
+            {% if orders %}
+                {% for order in orders %}
+                    <option value="{{ order.id }}">
+                        #{{ order.id }} —
+                        {{ order.username }} —
+                        {{ order.brand }} {{ order.model }}
+                        ({{ order.rent_start }} → {{ order.rent_end }})
+                    </option>
+                {% endfor %}
+            {% else %}
+                <option disabled selected>
+                    Немає доступних замовлень для повернення
                 </option>
-            {% endfor %}
+            {% endif %}
+
         </select>
 
+        <!-- ⛽ ПАЛЬНЕ -->
         <label for="fuel_level">Рівень пального</label>
-        <input type="text" id="fuel_level" name="fuel_level">
+        <input type="text" id="fuel_level" name="fuel_level" placeholder="наприклад: 50%">
 
+        <!--  ПРОБІГ -->
         <label for="mileage">Пробіг</label>
-        <input type="number" id="mileage" name="mileage">
+        <input type="number" id="mileage" name="mileage" placeholder="км">
 
+        <!--  НОТАТКИ -->
         <label for="notes">Примітки</label>
-        <input type="text" id="notes" name="notes">
+        <input type="text" id="notes" name="notes" placeholder="додаткова інформація">
 
-        <button type="submit" class="btn btn-primary">Зареєструвати повернення</button>
+        <!--  КНОПКА -->
+        {% if orders %}
+            <button type="submit" class="btn btn-primary">
+                Зареєструвати повернення
+            </button>
+        {% else %}
+            <button class="btn btn-primary" disabled>
+                Немає що повертати
+            </button>
+        {% endif %}
+
     </form>
 </div>
+
 
 <div class="card">
     <h2>Список повернень</h2>
@@ -47,24 +75,41 @@
                     <th>Примітки</th>
                 </tr>
             </thead>
+
             <tbody>
                 {% for item in returns %}
                     <tr>
-                        <td>{{ item.id }}</td>
-                        <td>{{ item.order_id }}</td>
-                        <td>{{ item.user_full_name }}</td>
-                        <td>{{ item.brand }} {{ item.model }}</td>
+                        <td>#{{ item.id }}</td>
+
+                        <td>#{{ item.order_id }}</td>
+
+                        <td>
+                            {{ item.user_full_name or '-' }}
+                        </td>
+
+                        <td>
+                            {{ item.brand }} {{ item.model }}
+                        </td>
+
                         <td>{{ item.plate_number }}</td>
-                        <td>{{ item.returned_at }}</td>
+
+                        <td>
+                            {{ item.returned_at.strftime('%Y-%m-%d %H:%M') if item.returned_at else '-' }}
+                        </td>
+
                         <td>{{ item.fuel_level or '-' }}</td>
+
                         <td>{{ item.mileage or '-' }}</td>
+
                         <td>{{ item.notes or '-' }}</td>
                     </tr>
                 {% endfor %}
             </tbody>
+
         </table>
     {% else %}
         <p>Повернення відсутні.</p>
     {% endif %}
 </div>
+
 {% endblock %}

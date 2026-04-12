@@ -38,10 +38,11 @@ class AdminController(ControllerBase):
 
     def returns(self, request):
         returns = self.admin_service.get_returns()
-        orders = self.admin_service.get_all_orders()
+        orders = self.admin_service.get_orders_for_return()
 
         return self.render("admin/returns.html", {
-            "returns": returns
+            "returns": returns,
+            "orders": orders
         })
 
     def register_return(self, request):
@@ -49,6 +50,8 @@ class AdminController(ControllerBase):
 
         self.admin_service.register_return(
             int(data.get("order_id")),
+            data.get("fuel_level"),
+            data.get("mileage"),
             data.get("notes")
         )
 
@@ -56,14 +59,6 @@ class AdminController(ControllerBase):
 
         return self.redirect("/admin/returns")
 
-    def damages(self, request):
-        damages = self.admin_service.get_damages()
-        orders = self.admin_service.get_all_orders()
-
-        return self.render("admin/damages.html", {
-            "damages": damages,
-            "orders": orders
-        })
 
     def create_damage(self, request):
         data = request.get("data", {})
@@ -77,3 +72,13 @@ class AdminController(ControllerBase):
         logger.info(f"Damage invoice created for order {data.get('order_id')}")
 
         return self.redirect("/admin/damages")
+
+
+    def damages(self, request):
+        damages = self.admin_service.get_damages()
+        orders = self.admin_service.get_orders_for_damages()
+
+        return self.render("admin/damages.html", {
+            "damages": damages,
+            "orders": orders
+        })

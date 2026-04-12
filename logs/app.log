@@ -3838,3 +3838,1616 @@ DETAIL:  Failing row contains (5, 8, 5, П І Б, AA123456, 2022-11-11, 2022-11-
 2026-04-12 19:03:59,677 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
 2026-04-12 19:04:11,872 | INFO | car_rental_app | Server stopped
 2026-04-12 19:04:11,872 | INFO | car_rental_app | Server connection closed
+2026-04-12 19:10:30,198 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 19:10:32,684 | INFO | car_rental_app | GET /
+2026-04-12 19:10:32,684 | INFO | car_rental_app | guest GET /
+2026-04-12 19:10:32,684 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 19:10:32,690 | INFO | car_rental_app | GET /login
+2026-04-12 19:10:32,690 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:10:32,705 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 19:10:32,750 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:10:38,454 | INFO | car_rental_app | POST /login
+2026-04-12 19:10:38,454 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:10:38,491 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:10:38,521 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:10:42,172 | INFO | car_rental_app | POST /login
+2026-04-12 19:10:42,173 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:10:42,232 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:10:42,290 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:10:50,962 | INFO | car_rental_app | POST /login
+2026-04-12 19:10:50,962 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:10:51,023 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:10:51,059 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:01,381 | INFO | car_rental_app | POST /login
+2026-04-12 19:11:01,381 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:11:01,447 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:11:01,492 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:07,555 | INFO | car_rental_app | POST /login
+2026-04-12 19:11:07,555 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:11:07,592 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:11:07,619 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:15,296 | INFO | car_rental_app | POST /login
+2026-04-12 19:11:15,297 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:11:15,374 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 19:11:15,374 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 19:11:15,382 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 19:11:15,383 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 19:11:15,706 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:11:15,739 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:18,410 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:11:18,411 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:11:18,510 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:11:18,548 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:23,041 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:11:23,042 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:11:23,112 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:11:23,167 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:39,506 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 19:11:39,506 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 19:11:39,723 | INFO | car_rental_app | Order 3 approved
+2026-04-12 19:11:39,723 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 19:11:39,729 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:11:39,729 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:11:39,784 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:11:39,850 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:42,259 | INFO | car_rental_app | GET /login
+2026-04-12 19:11:42,260 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:11:42,260 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 19:11:42,267 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 19:11:42,268 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 19:11:42,416 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:11:42,434 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:44,407 | INFO | car_rental_app | GET /logout
+2026-04-12 19:11:44,408 | INFO | car_rental_app | guest GET /logout
+2026-04-12 19:11:44,408 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 19:11:44,428 | INFO | car_rental_app | GET /login
+2026-04-12 19:11:44,429 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:11:44,429 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 19:11:44,475 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:51,941 | INFO | car_rental_app | POST /login
+2026-04-12 19:11:51,941 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:11:52,002 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 19:11:52,003 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 19:11:52,010 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 19:11:52,010 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 19:11:52,144 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:11:52,178 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:11:55,131 | INFO | car_rental_app | POST /orders/pay
+2026-04-12 19:11:55,132 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-12 19:11:55,254 | INFO | car_rental_app | Order 3 paid
+2026-04-12 19:11:55,255 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 302 -"
+2026-04-12 19:11:55,261 | INFO | car_rental_app | GET /orders/my
+2026-04-12 19:11:55,261 | INFO | car_rental_app | guest GET /orders/my
+2026-04-12 19:11:55,335 | INFO | car_rental_app | 127.0.0.1 - ""GET /orders/my HTTP/1.1" 200 -"
+2026-04-12 19:11:55,379 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:16:19,757 | INFO | car_rental_app | POST /orders/pay
+2026-04-12 19:16:19,757 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-12 19:16:19,821 | ERROR | car_rental_app | Request handling error: Вже оплачено
+2026-04-12 19:16:19,821 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 500 -"
+2026-04-12 19:16:22,762 | INFO | car_rental_app | GET /login
+2026-04-12 19:16:22,762 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:16:22,763 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 19:16:24,190 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 19:16:24,199 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 19:16:24,360 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:16:24,405 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:16:27,196 | INFO | car_rental_app | GET /logout
+2026-04-12 19:16:27,196 | INFO | car_rental_app | guest GET /logout
+2026-04-12 19:16:27,196 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 19:16:27,216 | INFO | car_rental_app | GET /login
+2026-04-12 19:16:27,216 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:16:27,217 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 19:16:27,263 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:16:34,079 | INFO | car_rental_app | POST /login
+2026-04-12 19:16:34,079 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:16:34,159 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 19:16:34,216 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:16:40,899 | INFO | car_rental_app | POST /login
+2026-04-12 19:16:40,900 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:16:40,966 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 19:16:40,966 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 19:16:40,973 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 19:16:40,974 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 19:16:41,331 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:16:41,374 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:16:44,709 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:16:44,709 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:16:44,771 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:16:44,825 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:35:46,524 | INFO | car_rental_app | Server stopped
+2026-04-12 19:35:46,525 | INFO | car_rental_app | Server connection closed
+2026-04-12 19:35:47,629 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 19:35:49,123 | INFO | car_rental_app | GET /
+2026-04-12 19:35:49,124 | INFO | car_rental_app | guest GET /
+2026-04-12 19:35:49,124 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 19:35:49,128 | INFO | car_rental_app | GET /login
+2026-04-12 19:35:49,129 | INFO | car_rental_app | guest GET /login
+2026-04-12 19:35:49,142 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 19:35:49,181 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:35:56,516 | INFO | car_rental_app | POST /login
+2026-04-12 19:35:56,516 | INFO | car_rental_app | guest POST /login
+2026-04-12 19:35:56,594 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 19:35:56,595 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 19:35:56,605 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 19:35:56,605 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 19:35:57,003 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 19:35:57,074 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:35:59,857 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:35:59,858 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:35:59,951 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:36:00,015 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:36:22,365 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 19:36:22,365 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 19:36:22,433 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 19:36:22,478 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 19:38:01,449 | INFO | car_rental_app | Server stopped
+2026-04-12 19:38:01,450 | INFO | car_rental_app | Server connection closed
+2026-04-12 20:08:26,564 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 20:08:28,188 | INFO | car_rental_app | GET /
+2026-04-12 20:08:28,189 | INFO | car_rental_app | guest GET /
+2026-04-12 20:08:28,189 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 20:08:28,192 | INFO | car_rental_app | GET /login
+2026-04-12 20:08:28,193 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:08:28,207 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:08:28,247 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:08:37,835 | INFO | car_rental_app | POST /login
+2026-04-12 20:08:37,835 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:08:37,912 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:08:37,912 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:08:37,921 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:08:37,921 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:08:38,297 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:08:38,325 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:08:40,786 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:08:40,787 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:08:40,869 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:08:40,908 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:17:53,815 | INFO | car_rental_app | Server stopped
+2026-04-12 20:17:53,815 | INFO | car_rental_app | Server connection closed
+2026-04-12 20:17:54,936 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 20:17:56,398 | INFO | car_rental_app | GET /
+2026-04-12 20:17:56,398 | INFO | car_rental_app | guest GET /
+2026-04-12 20:17:56,398 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 20:17:56,403 | INFO | car_rental_app | GET /login
+2026-04-12 20:17:56,403 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:17:56,418 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:17:56,452 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:18:05,556 | INFO | car_rental_app | POST /login
+2026-04-12 20:18:05,556 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:18:05,625 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:18:05,625 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:18:05,635 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:18:05,635 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:18:05,922 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:18:05,956 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:18:09,006 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:18:09,007 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:18:09,044 | ERROR | car_rental_app | Request handling error: 'order' is undefined
+2026-04-12 20:18:09,044 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 500 -"
+2026-04-12 20:18:17,940 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:18:17,941 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:18:18,001 | ERROR | car_rental_app | Request handling error: 'order' is undefined
+2026-04-12 20:18:18,002 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 500 -"
+2026-04-12 20:31:27,277 | INFO | car_rental_app | Server stopped
+2026-04-12 20:31:27,277 | INFO | car_rental_app | Server connection closed
+2026-04-12 20:31:28,296 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 20:31:29,804 | INFO | car_rental_app | GET /
+2026-04-12 20:31:29,804 | INFO | car_rental_app | guest GET /
+2026-04-12 20:31:29,805 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 20:31:29,811 | INFO | car_rental_app | GET /login
+2026-04-12 20:31:29,811 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:31:29,825 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:31:29,863 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:31:37,722 | INFO | car_rental_app | POST /login
+2026-04-12 20:31:37,722 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:31:37,753 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:31:37,753 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:31:37,757 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:31:37,757 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:31:38,005 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:31:38,029 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:31:41,494 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:31:41,495 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:31:41,550 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:31:41,586 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:31:54,186 | INFO | car_rental_app | GET /login
+2026-04-12 20:31:54,187 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:31:54,187 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 20:31:54,208 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:31:54,209 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:31:54,398 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:31:54,415 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:31:56,054 | INFO | car_rental_app | GET /logout
+2026-04-12 20:31:56,055 | INFO | car_rental_app | guest GET /logout
+2026-04-12 20:31:56,055 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 20:31:56,077 | INFO | car_rental_app | GET /login
+2026-04-12 20:31:56,077 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:31:56,078 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:31:56,128 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:32:13,951 | INFO | car_rental_app | POST /login
+2026-04-12 20:32:13,952 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:32:14,010 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 20:32:14,010 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:32:14,017 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:32:14,017 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:32:14,151 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:32:14,194 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:32:29,761 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 20:32:29,761 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 20:32:29,761 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 20:32:29,773 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:32:29,774 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:32:29,854 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:32:29,885 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:32:37,150 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 20:32:37,150 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 20:32:37,151 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 20:32:37,171 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:32:37,171 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:32:37,284 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:32:37,324 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:32:49,429 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 20:32:49,430 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 20:32:49,430 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 20:32:49,456 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:32:49,456 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:32:49,580 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:32:49,625 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:32:54,233 | INFO | car_rental_app | GET /logout
+2026-04-12 20:32:54,233 | INFO | car_rental_app | guest GET /logout
+2026-04-12 20:32:54,233 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 20:32:54,255 | INFO | car_rental_app | GET /login
+2026-04-12 20:32:54,256 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:32:54,256 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:32:54,314 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:06,234 | INFO | car_rental_app | GET /logout
+2026-04-12 20:33:06,234 | INFO | car_rental_app | guest GET /logout
+2026-04-12 20:33:06,234 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 20:33:06,254 | INFO | car_rental_app | GET /login
+2026-04-12 20:33:06,254 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:33:06,254 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:33:06,290 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:13,394 | INFO | car_rental_app | POST /login
+2026-04-12 20:33:13,394 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:33:13,456 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:33:13,457 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:33:13,464 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:33:13,464 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:33:13,822 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:33:13,895 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:17,377 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:33:17,377 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:33:17,440 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:33:17,499 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:19,476 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 20:33:19,476 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 20:33:19,702 | INFO | car_rental_app | Order 2 approved
+2026-04-12 20:33:19,703 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 20:33:19,710 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:33:19,710 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:33:19,768 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:33:19,821 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:24,422 | INFO | car_rental_app | GET /login
+2026-04-12 20:33:24,423 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:33:24,423 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 20:33:24,449 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:33:24,449 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:33:24,834 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:33:24,880 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:26,378 | INFO | car_rental_app | GET /logout
+2026-04-12 20:33:26,378 | INFO | car_rental_app | guest GET /logout
+2026-04-12 20:33:26,378 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 20:33:26,399 | INFO | car_rental_app | GET /login
+2026-04-12 20:33:26,399 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:33:26,400 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:33:26,459 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:31,577 | INFO | car_rental_app | POST /login
+2026-04-12 20:33:31,580 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:33:31,691 | INFO | car_rental_app | User 'client6' with role 'client' logged in
+2026-04-12 20:33:31,692 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:33:31,709 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:33:31,710 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:33:31,833 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:33:31,863 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:33,819 | INFO | car_rental_app | POST /orders/pay
+2026-04-12 20:33:33,819 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-12 20:33:33,946 | INFO | car_rental_app | Order 2 paid
+2026-04-12 20:33:33,946 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 302 -"
+2026-04-12 20:33:33,954 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 20:33:33,954 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 20:33:34,028 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:33:34,050 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:37,762 | INFO | car_rental_app | GET /logout
+2026-04-12 20:33:37,762 | INFO | car_rental_app | guest GET /logout
+2026-04-12 20:33:37,762 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 20:33:37,783 | INFO | car_rental_app | GET /login
+2026-04-12 20:33:37,784 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:33:37,784 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:33:37,850 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:47,713 | INFO | car_rental_app | POST /login
+2026-04-12 20:33:47,714 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:33:47,790 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 20:33:47,854 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:54,183 | INFO | car_rental_app | POST /login
+2026-04-12 20:33:54,183 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:33:54,245 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:33:54,245 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:33:54,253 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:33:54,253 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:33:54,586 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:33:54,605 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:33:57,691 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:33:57,691 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:33:57,764 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:33:57,819 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:43:14,644 | INFO | car_rental_app | Server stopped
+2026-04-12 20:43:14,645 | INFO | car_rental_app | Server connection closed
+2026-04-12 20:43:15,882 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 20:43:17,673 | INFO | car_rental_app | GET /
+2026-04-12 20:43:17,673 | INFO | car_rental_app | guest GET /
+2026-04-12 20:43:17,674 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 20:43:17,706 | INFO | car_rental_app | GET /login
+2026-04-12 20:43:17,707 | INFO | car_rental_app | guest GET /login
+2026-04-12 20:43:17,744 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 20:43:17,805 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:43:27,030 | INFO | car_rental_app | POST /login
+2026-04-12 20:43:27,031 | INFO | car_rental_app | guest POST /login
+2026-04-12 20:43:27,095 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 20:43:27,096 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 20:43:27,104 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 20:43:27,105 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 20:43:27,467 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 20:43:27,522 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:43:33,795 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 20:43:33,795 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 20:43:33,907 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 20:43:33,979 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:43:46,532 | INFO | car_rental_app | GET /admin/damages
+2026-04-12 20:43:46,533 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-12 20:43:46,683 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-12 20:43:46,728 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 20:43:55,698 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 20:43:55,698 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 20:43:55,861 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 20:43:55,909 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:32:20,727 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 21:32:20,727 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 21:32:20,787 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 21:32:20,802 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:32:21,815 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 21:32:21,815 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 21:32:21,852 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 21:32:21,865 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:35:26,443 | INFO | car_rental_app | Server stopped
+2026-04-12 21:35:26,443 | INFO | car_rental_app | Server connection closed
+2026-04-12 21:41:08,520 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 21:41:14,090 | INFO | car_rental_app | GET /
+2026-04-12 21:41:14,090 | INFO | car_rental_app | guest GET /
+2026-04-12 21:41:14,091 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 21:41:14,099 | INFO | car_rental_app | GET /login
+2026-04-12 21:41:14,099 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:41:14,106 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:41:14,118 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:41:19,891 | INFO | car_rental_app | GET /register
+2026-04-12 21:41:19,892 | INFO | car_rental_app | guest GET /register
+2026-04-12 21:41:19,893 | INFO | car_rental_app | 127.0.0.1 - ""GET /register HTTP/1.1" 200 -"
+2026-04-12 21:41:31,530 | INFO | car_rental_app | POST /register
+2026-04-12 21:41:31,530 | INFO | car_rental_app | guest POST /register
+2026-04-12 21:41:31,573 | INFO | car_rental_app | 127.0.0.1 - ""POST /register HTTP/1.1" 302 -"
+2026-04-12 21:41:31,575 | INFO | car_rental_app | GET /login
+2026-04-12 21:41:31,575 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:41:31,575 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:41:31,590 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:41:39,930 | INFO | car_rental_app | POST /login
+2026-04-12 21:41:39,931 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:41:39,963 | INFO | car_rental_app | User 'client22' with role 'client' logged in
+2026-04-12 21:41:39,963 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:41:39,965 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:41:39,966 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:41:40,002 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:41:40,024 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:41:56,134 | INFO | car_rental_app | POST /orders/create
+2026-04-12 21:41:56,134 | INFO | car_rental_app | guest POST /orders/create
+2026-04-12 21:41:56,204 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/create HTTP/1.1" 302 -"
+2026-04-12 21:41:56,206 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:41:56,206 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:41:56,234 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:41:56,246 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:14,341 | INFO | car_rental_app | GET /logout
+2026-04-12 21:42:14,341 | INFO | car_rental_app | guest GET /logout
+2026-04-12 21:42:14,342 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 21:42:14,360 | INFO | car_rental_app | GET /login
+2026-04-12 21:42:14,360 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:42:14,361 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:42:14,385 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:19,107 | INFO | car_rental_app | POST /login
+2026-04-12 21:42:19,107 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:42:19,127 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 21:42:19,127 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:42:19,130 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:42:19,130 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:42:19,235 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:42:19,251 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:22,074 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:42:22,074 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:42:22,117 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 21:42:22,132 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:24,480 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 21:42:24,481 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 21:42:24,576 | INFO | car_rental_app | Order 7 approved
+2026-04-12 21:42:24,576 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 21:42:24,578 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:42:24,578 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:42:24,593 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 21:42:24,607 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:30,084 | INFO | car_rental_app | GET /login
+2026-04-12 21:42:30,084 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:42:30,085 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 21:42:30,105 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:42:30,106 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:42:30,206 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:42:30,218 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:42:32,095 | INFO | car_rental_app | GET /logout
+2026-04-12 21:42:32,095 | INFO | car_rental_app | guest GET /logout
+2026-04-12 21:42:32,095 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 21:42:32,108 | INFO | car_rental_app | GET /login
+2026-04-12 21:42:32,108 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:42:32,108 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:42:32,125 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:44:20,446 | INFO | car_rental_app | GET /login
+2026-04-12 21:44:20,446 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:44:20,446 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:44:20,469 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:44:30,600 | INFO | car_rental_app | POST /login
+2026-04-12 21:44:30,600 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:44:30,634 | INFO | car_rental_app | User 'client22' with role 'client' logged in
+2026-04-12 21:44:30,634 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:44:30,637 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:44:30,637 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:44:30,667 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:44:30,681 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:44:33,179 | INFO | car_rental_app | POST /orders/pay
+2026-04-12 21:44:33,179 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-12 21:44:33,263 | ERROR | car_rental_app | Request handling error: new row for relation "orders" violates check constraint "orders_order_status_check"
+DETAIL:  Failing row contains (7, 10, 4, П І Б, AA123456, 2022-03-12, 2022-03-14, 7200.00, paid, active, null, null, 0.00, 2026-04-12 21:41:56.191797).
+
+2026-04-12 21:44:33,263 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 500 -"
+2026-04-12 21:47:44,183 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 21:47:45,954 | INFO | car_rental_app | GET /
+2026-04-12 21:47:45,955 | INFO | car_rental_app | guest GET /
+2026-04-12 21:47:45,955 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 21:47:45,958 | INFO | car_rental_app | GET /login
+2026-04-12 21:47:45,958 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:47:45,966 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:47:45,993 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:47:52,061 | INFO | car_rental_app | POST /login
+2026-04-12 21:47:52,062 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:47:52,095 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 21:47:52,095 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:47:52,098 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:47:52,098 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:47:52,195 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:47:52,215 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:47:54,854 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:47:54,855 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:47:54,902 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 21:47:54,918 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:48:08,631 | INFO | car_rental_app | POST /login
+2026-04-12 21:48:08,632 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:48:08,671 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 21:48:08,689 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:48:13,903 | INFO | car_rental_app | POST /login
+2026-04-12 21:48:13,903 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:48:13,932 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 21:48:13,946 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:48:18,786 | INFO | car_rental_app | POST /login
+2026-04-12 21:48:18,786 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:48:18,815 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 21:48:18,827 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:48:20,274 | INFO | car_rental_app | GET /register
+2026-04-12 21:48:20,275 | INFO | car_rental_app | guest GET /register
+2026-04-12 21:48:20,279 | INFO | car_rental_app | 127.0.0.1 - ""GET /register HTTP/1.1" 200 -"
+2026-04-12 21:48:28,809 | INFO | car_rental_app | POST /register
+2026-04-12 21:48:28,810 | INFO | car_rental_app | guest POST /register
+2026-04-12 21:48:28,837 | INFO | car_rental_app | 127.0.0.1 - ""POST /register HTTP/1.1" 400 -"
+2026-04-12 21:48:30,899 | INFO | car_rental_app | GET /login
+2026-04-12 21:48:30,899 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:48:30,900 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 21:48:30,921 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:48:30,921 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:48:31,031 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:48:31,042 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:48:54,704 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 21:48:56,913 | INFO | car_rental_app | GET /
+2026-04-12 21:48:56,913 | INFO | car_rental_app | guest GET /
+2026-04-12 21:48:56,913 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 21:48:56,916 | INFO | car_rental_app | GET /login
+2026-04-12 21:48:56,916 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:48:56,922 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:48:56,943 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:02,810 | INFO | car_rental_app | POST /login
+2026-04-12 21:49:02,810 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:49:02,847 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 21:49:02,873 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:05,587 | INFO | car_rental_app | GET /register
+2026-04-12 21:49:05,587 | INFO | car_rental_app | guest GET /register
+2026-04-12 21:49:05,588 | INFO | car_rental_app | 127.0.0.1 - ""GET /register HTTP/1.1" 200 -"
+2026-04-12 21:49:17,055 | INFO | car_rental_app | POST /register
+2026-04-12 21:49:17,055 | INFO | car_rental_app | guest POST /register
+2026-04-12 21:49:17,109 | INFO | car_rental_app | 127.0.0.1 - ""POST /register HTTP/1.1" 302 -"
+2026-04-12 21:49:17,112 | INFO | car_rental_app | GET /login
+2026-04-12 21:49:17,112 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:49:17,112 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:49:17,129 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:22,184 | INFO | car_rental_app | POST /login
+2026-04-12 21:49:22,184 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:49:22,217 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 21:49:22,217 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:49:22,219 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:49:22,220 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:49:22,257 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:49:22,276 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:35,861 | INFO | car_rental_app | POST /orders/create
+2026-04-12 21:49:35,861 | INFO | car_rental_app | guest POST /orders/create
+2026-04-12 21:49:35,931 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/create HTTP/1.1" 302 -"
+2026-04-12 21:49:35,933 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:49:35,933 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:49:35,961 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:49:35,973 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:43,756 | INFO | car_rental_app | GET /logout
+2026-04-12 21:49:43,756 | INFO | car_rental_app | guest GET /logout
+2026-04-12 21:49:43,756 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 21:49:43,775 | INFO | car_rental_app | GET /login
+2026-04-12 21:49:43,775 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:49:43,776 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:49:43,794 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:50,536 | INFO | car_rental_app | POST /login
+2026-04-12 21:49:50,536 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:49:50,555 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 21:49:50,555 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:49:50,557 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:49:50,557 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:49:50,653 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:49:50,669 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:54,449 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:49:54,449 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:49:54,472 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 21:49:54,490 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:49:56,658 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-12 21:49:56,658 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-12 21:49:56,758 | INFO | car_rental_app | Order 1 approved
+2026-04-12 21:49:56,758 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-12 21:49:56,761 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:49:56,762 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:49:56,778 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 21:49:56,793 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:08,601 | INFO | car_rental_app | GET /login
+2026-04-12 21:50:08,601 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:50:08,602 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 21:50:08,620 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:50:08,621 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:50:08,725 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:50:08,738 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:10,241 | INFO | car_rental_app | GET /logout
+2026-04-12 21:50:10,241 | INFO | car_rental_app | guest GET /logout
+2026-04-12 21:50:10,241 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 21:50:10,248 | INFO | car_rental_app | GET /login
+2026-04-12 21:50:10,248 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:50:10,249 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:50:10,263 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:14,886 | INFO | car_rental_app | POST /login
+2026-04-12 21:50:14,887 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:50:14,916 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 21:50:14,916 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:50:14,918 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:50:14,918 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:50:14,947 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:50:14,960 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:17,803 | INFO | car_rental_app | POST /orders/pay
+2026-04-12 21:50:17,804 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-12 21:50:17,903 | INFO | car_rental_app | Order 1 paid
+2026-04-12 21:50:17,903 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 302 -"
+2026-04-12 21:50:17,906 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:50:17,906 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:50:17,942 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:50:17,953 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:27,084 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 21:50:27,084 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 21:50:27,084 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 302 -"
+2026-04-12 21:50:27,090 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 21:50:27,091 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 21:50:27,121 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:50:27,138 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:30,004 | INFO | car_rental_app | GET /logout
+2026-04-12 21:50:30,004 | INFO | car_rental_app | guest GET /logout
+2026-04-12 21:50:30,005 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 21:50:30,024 | INFO | car_rental_app | GET /login
+2026-04-12 21:50:30,024 | INFO | car_rental_app | guest GET /login
+2026-04-12 21:50:30,025 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 21:50:30,049 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:37,245 | INFO | car_rental_app | POST /login
+2026-04-12 21:50:37,245 | INFO | car_rental_app | guest POST /login
+2026-04-12 21:50:37,284 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 21:50:37,284 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 21:50:37,286 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 21:50:37,286 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 21:50:37,380 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 21:50:37,395 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:41,157 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 21:50:41,157 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 21:50:41,195 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 21:50:41,214 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:49,890 | INFO | car_rental_app | GET /admin/damages
+2026-04-12 21:50:49,891 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-12 21:50:49,945 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-12 21:50:49,957 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 21:50:55,067 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 21:50:55,067 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 21:50:55,100 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 21:50:55,116 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:21:28,118 | INFO | car_rental_app | GET /login
+2026-04-12 23:21:28,119 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:21:28,119 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-12 23:21:28,126 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:21:28,126 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:21:28,348 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:21:28,374 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:21:38,157 | INFO | car_rental_app | Server stopped
+2026-04-12 23:21:38,158 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:21:39,097 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:21:40,905 | INFO | car_rental_app | GET /
+2026-04-12 23:21:40,906 | INFO | car_rental_app | guest GET /
+2026-04-12 23:21:40,906 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:21:40,911 | INFO | car_rental_app | GET /login
+2026-04-12 23:21:40,912 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:21:40,925 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:21:40,943 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:22:39,859 | INFO | car_rental_app | Server stopped
+2026-04-12 23:22:39,859 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:22:40,849 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:22:42,481 | INFO | car_rental_app | GET /
+2026-04-12 23:22:42,481 | INFO | car_rental_app | guest GET /
+2026-04-12 23:22:42,481 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:22:42,488 | INFO | car_rental_app | GET /login
+2026-04-12 23:22:42,488 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:22:42,504 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:22:42,529 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:22:47,136 | INFO | car_rental_app | GET /register
+2026-04-12 23:22:47,136 | INFO | car_rental_app | guest GET /register
+2026-04-12 23:22:47,138 | INFO | car_rental_app | 127.0.0.1 - ""GET /register HTTP/1.1" 200 -"
+2026-04-12 23:23:03,001 | INFO | car_rental_app | POST /register
+2026-04-12 23:23:03,001 | INFO | car_rental_app | guest POST /register
+2026-04-12 23:23:03,137 | INFO | car_rental_app | 127.0.0.1 - ""POST /register HTTP/1.1" 302 -"
+2026-04-12 23:23:03,139 | INFO | car_rental_app | GET /login
+2026-04-12 23:23:03,140 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:23:03,140 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:23:03,158 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:23:12,587 | INFO | car_rental_app | POST /login
+2026-04-12 23:23:12,588 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:23:12,654 | INFO | car_rental_app | User 'client33' with role 'client' logged in
+2026-04-12 23:23:12,654 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:23:12,662 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:23:12,663 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:23:12,815 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:23:12,837 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:23:54,140 | INFO | car_rental_app | GET /orders/my
+2026-04-12 23:23:54,140 | INFO | car_rental_app | guest GET /orders/my
+2026-04-12 23:23:54,232 | INFO | car_rental_app | 127.0.0.1 - ""GET /orders/my HTTP/1.1" 200 -"
+2026-04-12 23:23:54,279 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:23:57,456 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:23:57,457 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:23:57,508 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:23:57,522 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:23:58,944 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:23:58,944 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:23:58,977 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:23:58,989 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:24:05,484 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:24:05,485 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:24:05,560 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:24:05,573 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:24:06,358 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:24:06,358 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:24:06,416 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:24:06,427 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:24:06,837 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:24:06,838 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:24:06,904 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:24:06,916 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:27:58,519 | INFO | car_rental_app | Server stopped
+2026-04-12 23:27:58,519 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:28:04,881 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:28:06,997 | INFO | car_rental_app | GET /
+2026-04-12 23:28:06,997 | INFO | car_rental_app | guest GET /
+2026-04-12 23:28:06,997 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:28:07,000 | INFO | car_rental_app | GET /login
+2026-04-12 23:28:07,000 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:28:07,010 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:28:07,031 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:28:26,775 | INFO | car_rental_app | Server stopped
+2026-04-12 23:28:26,775 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:28:30,561 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:28:31,979 | INFO | car_rental_app | GET /
+2026-04-12 23:28:31,979 | INFO | car_rental_app | guest GET /
+2026-04-12 23:28:31,979 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:28:31,983 | INFO | car_rental_app | GET /login
+2026-04-12 23:28:31,983 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:28:31,989 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:28:32,002 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:29:29,886 | INFO | car_rental_app | Server stopped
+2026-04-12 23:29:29,886 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:29:30,852 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:29:32,703 | INFO | car_rental_app | GET /
+2026-04-12 23:29:32,704 | INFO | car_rental_app | guest GET /
+2026-04-12 23:29:32,704 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:29:32,708 | INFO | car_rental_app | GET /login
+2026-04-12 23:29:32,708 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:29:32,718 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:29:32,738 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:30:47,968 | INFO | car_rental_app | Server stopped
+2026-04-12 23:30:47,969 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:30:48,755 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:30:50,682 | INFO | car_rental_app | GET /
+2026-04-12 23:30:50,682 | INFO | car_rental_app | guest GET /
+2026-04-12 23:30:50,682 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:30:50,685 | INFO | car_rental_app | GET /login
+2026-04-12 23:30:50,685 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:30:50,696 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:30:50,715 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:33:30,293 | INFO | car_rental_app | Server stopped
+2026-04-12 23:33:30,294 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:33:31,004 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:33:32,566 | INFO | car_rental_app | GET /
+2026-04-12 23:33:32,566 | INFO | car_rental_app | guest GET /
+2026-04-12 23:33:32,567 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:33:32,570 | INFO | car_rental_app | GET /login
+2026-04-12 23:33:32,570 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:33:32,579 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:33:32,598 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:33:47,415 | INFO | car_rental_app | Server stopped
+2026-04-12 23:33:47,416 | INFO | car_rental_app | Server connection closed
+2026-04-12 23:33:48,086 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-12 23:33:49,589 | INFO | car_rental_app | GET /
+2026-04-12 23:33:49,589 | INFO | car_rental_app | guest GET /
+2026-04-12 23:33:49,589 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-12 23:33:49,592 | INFO | car_rental_app | GET /login
+2026-04-12 23:33:49,592 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:33:49,601 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:33:49,615 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:34:02,449 | INFO | car_rental_app | POST /login
+2026-04-12 23:34:02,449 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:34:02,471 | INFO | car_rental_app | User 'client33' with role 'client' logged in
+2026-04-12 23:34:02,472 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:34:02,474 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:34:02,474 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:34:02,510 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:34:02,532 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:38:11,599 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:38:11,599 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:38:11,629 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:38:11,640 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:38:13,257 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:38:13,258 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:38:13,294 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:38:13,306 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:40:46,501 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:40:46,501 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:40:46,538 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:40:46,553 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:41:11,204 | INFO | car_rental_app | GET /logout
+2026-04-12 23:41:11,204 | INFO | car_rental_app | guest GET /logout
+2026-04-12 23:41:11,205 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 23:41:11,219 | INFO | car_rental_app | GET /login
+2026-04-12 23:41:11,219 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:41:11,220 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:41:11,238 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:42:19,102 | INFO | car_rental_app | GET /login
+2026-04-12 23:42:19,102 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:42:19,102 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:42:19,145 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:42:30,610 | INFO | car_rental_app | GET /login
+2026-04-12 23:42:30,611 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:42:30,611 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:42:30,626 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:42:43,717 | INFO | car_rental_app | POST /login
+2026-04-12 23:42:43,717 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:42:43,734 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 23:42:43,747 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:42:54,603 | INFO | car_rental_app | POST /login
+2026-04-12 23:42:54,603 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:42:54,635 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 23:42:54,635 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:42:54,637 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:42:54,637 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:42:54,666 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:42:54,678 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:43:03,568 | INFO | car_rental_app | GET /logout
+2026-04-12 23:43:03,568 | INFO | car_rental_app | guest GET /logout
+2026-04-12 23:43:03,569 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 23:43:03,585 | INFO | car_rental_app | GET /login
+2026-04-12 23:43:03,585 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:43:03,586 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:43:03,608 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:43:09,306 | INFO | car_rental_app | POST /login
+2026-04-12 23:43:09,306 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:43:09,336 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 23:43:09,336 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:43:09,338 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:43:09,338 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:43:09,449 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:43:09,465 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:43:20,699 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 23:43:20,699 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 23:43:20,752 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 23:43:20,765 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:43:37,257 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:43:37,257 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:43:37,359 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:43:37,373 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:44:26,750 | INFO | car_rental_app | POST /login
+2026-04-12 23:44:26,750 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:44:26,789 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 23:44:26,790 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:44:26,792 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:44:26,792 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:44:26,889 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:44:26,902 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:14,911 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:45:14,911 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:45:15,014 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:45:15,028 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:17,759 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 23:45:17,759 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 23:45:17,832 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 23:45:17,844 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:25,081 | INFO | car_rental_app | GET /admin/damages
+2026-04-12 23:45:25,081 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-12 23:45:25,162 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-12 23:45:25,174 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:31,395 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:45:31,395 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:45:31,533 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:45:31,544 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:33,807 | INFO | car_rental_app | GET /logout
+2026-04-12 23:45:33,807 | INFO | car_rental_app | guest GET /logout
+2026-04-12 23:45:33,808 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 23:45:33,823 | INFO | car_rental_app | GET /login
+2026-04-12 23:45:33,823 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:45:33,824 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:45:33,842 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:43,965 | INFO | car_rental_app | GET /register
+2026-04-12 23:45:43,965 | INFO | car_rental_app | guest GET /register
+2026-04-12 23:45:43,970 | INFO | car_rental_app | 127.0.0.1 - ""GET /register HTTP/1.1" 200 -"
+2026-04-12 23:45:48,685 | INFO | car_rental_app | POST /login
+2026-04-12 23:45:48,685 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:45:48,701 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-12 23:45:48,714 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:45:53,535 | INFO | car_rental_app | POST /login
+2026-04-12 23:45:53,535 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:45:53,554 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-12 23:45:53,554 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:45:53,557 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:45:53,557 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:45:53,587 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:45:53,599 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:50:10,254 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:50:10,255 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:50:10,301 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:50:10,314 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:11,613 | INFO | car_rental_app | GET /client/dashboard
+2026-04-12 23:51:11,613 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-12 23:51:11,651 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:51:11,665 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:14,187 | INFO | car_rental_app | GET /logout
+2026-04-12 23:51:14,187 | INFO | car_rental_app | guest GET /logout
+2026-04-12 23:51:14,188 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 23:51:14,201 | INFO | car_rental_app | GET /login
+2026-04-12 23:51:14,201 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:51:14,202 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:51:14,220 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:28,201 | INFO | car_rental_app | GET /logout
+2026-04-12 23:51:28,202 | INFO | car_rental_app | guest GET /logout
+2026-04-12 23:51:28,202 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-12 23:51:28,221 | INFO | car_rental_app | GET /login
+2026-04-12 23:51:28,221 | INFO | car_rental_app | guest GET /login
+2026-04-12 23:51:28,222 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-12 23:51:28,242 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:38,592 | INFO | car_rental_app | POST /login
+2026-04-12 23:51:38,592 | INFO | car_rental_app | guest POST /login
+2026-04-12 23:51:38,628 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-12 23:51:38,628 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-12 23:51:38,630 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-12 23:51:38,630 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-12 23:51:38,730 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-12 23:51:38,742 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:45,899 | INFO | car_rental_app | GET /admin/damages
+2026-04-12 23:51:45,900 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-12 23:51:45,950 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-12 23:51:45,964 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:51:53,211 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 23:51:53,211 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 23:51:53,245 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 23:51:53,261 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:52:25,401 | INFO | car_rental_app | GET /admin/orders
+2026-04-12 23:52:25,402 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-12 23:52:25,440 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-12 23:52:25,458 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-12 23:53:07,877 | INFO | car_rental_app | GET /admin/returns
+2026-04-12 23:53:07,877 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-12 23:53:07,907 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-12 23:53:07,920 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:04:51,752 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:04:51,752 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:04:51,793 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:04:51,808 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:04:52,583 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:04:52,584 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:04:52,637 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:04:52,648 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:04:53,176 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:04:53,176 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:04:53,206 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:04:53,218 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:04:53,356 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:04:53,356 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:04:53,386 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:04:53,399 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:04:57,013 | INFO | car_rental_app | Server stopped
+2026-04-13 00:04:57,013 | INFO | car_rental_app | Server connection closed
+2026-04-13 00:04:58,239 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 00:05:00,130 | INFO | car_rental_app | GET /
+2026-04-13 00:05:00,130 | INFO | car_rental_app | guest GET /
+2026-04-13 00:05:00,130 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 00:05:00,133 | INFO | car_rental_app | GET /login
+2026-04-13 00:05:00,133 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:05:00,142 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:05:00,154 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:12,747 | INFO | car_rental_app | POST /login
+2026-04-13 00:05:12,748 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:05:12,789 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 00:05:12,789 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:05:12,792 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 00:05:12,792 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 00:05:12,892 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:05:12,907 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:17,128 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:05:17,128 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:05:17,167 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:05:17,179 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:23,524 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:05:23,524 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:05:23,594 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:05:23,606 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:28,134 | INFO | car_rental_app | GET /logout
+2026-04-13 00:05:28,134 | INFO | car_rental_app | guest GET /logout
+2026-04-13 00:05:28,135 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 00:05:28,151 | INFO | car_rental_app | GET /login
+2026-04-13 00:05:28,151 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:05:28,152 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:05:28,169 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:33,912 | INFO | car_rental_app | POST /login
+2026-04-13 00:05:33,913 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:05:33,929 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 00:05:33,929 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:05:33,932 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 00:05:33,932 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 00:05:33,967 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:05:33,985 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:55,452 | INFO | car_rental_app | POST /orders/create
+2026-04-13 00:05:55,453 | INFO | car_rental_app | guest POST /orders/create
+2026-04-13 00:05:55,518 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/create HTTP/1.1" 302 -"
+2026-04-13 00:05:55,520 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 00:05:55,520 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 00:05:55,548 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:05:55,561 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:05:59,898 | INFO | car_rental_app | GET /logout
+2026-04-13 00:05:59,899 | INFO | car_rental_app | guest GET /logout
+2026-04-13 00:05:59,899 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 00:05:59,915 | INFO | car_rental_app | GET /login
+2026-04-13 00:05:59,916 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:05:59,916 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:05:59,937 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:06:04,444 | INFO | car_rental_app | POST /login
+2026-04-13 00:06:04,444 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:06:04,476 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 00:06:04,489 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:06:10,846 | INFO | car_rental_app | POST /login
+2026-04-13 00:06:10,847 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:06:10,879 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 00:06:10,879 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:06:10,881 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 00:06:10,881 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 00:06:10,978 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:06:10,989 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:06:14,480 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:06:14,480 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:06:14,531 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:06:14,543 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:06:20,661 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:06:20,661 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:06:20,694 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:06:20,705 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:13:18,857 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:13:18,857 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:13:18,892 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:13:18,904 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:13:20,466 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:13:20,467 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:13:20,497 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:13:20,508 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:13:21,343 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:13:21,343 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:13:21,384 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:13:21,396 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:06,402 | INFO | car_rental_app | Server stopped
+2026-04-13 00:16:06,403 | INFO | car_rental_app | Server connection closed
+2026-04-13 00:16:07,323 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 00:16:09,082 | INFO | car_rental_app | GET /
+2026-04-13 00:16:09,083 | INFO | car_rental_app | guest GET /
+2026-04-13 00:16:09,083 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 00:16:09,086 | INFO | car_rental_app | GET /login
+2026-04-13 00:16:09,086 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:16:09,092 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:16:09,113 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:20,405 | INFO | car_rental_app | POST /login
+2026-04-13 00:16:20,406 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:16:20,444 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 00:16:20,444 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:16:20,446 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 00:16:20,447 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 00:16:20,544 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:16:20,564 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:23,172 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:16:23,173 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:16:23,229 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:16:23,240 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:29,293 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:16:29,293 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:16:29,340 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 00:16:29,351 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:35,126 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:16:35,126 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:16:35,160 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:16:35,174 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:37,999 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 00:16:38,000 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 00:16:38,044 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 00:16:38,057 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:40,187 | INFO | car_rental_app | POST /admin/orders/approve
+2026-04-13 00:16:40,187 | INFO | car_rental_app | guest POST /admin/orders/approve
+2026-04-13 00:16:40,315 | INFO | car_rental_app | Order 2 approved
+2026-04-13 00:16:40,315 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/orders/approve HTTP/1.1" 302 -"
+2026-04-13 00:16:40,318 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 00:16:40,318 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 00:16:40,343 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 00:16:40,356 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:52,518 | INFO | car_rental_app | GET /
+2026-04-13 00:16:52,518 | INFO | car_rental_app | guest GET /
+2026-04-13 00:16:52,518 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 00:16:52,520 | INFO | car_rental_app | GET /login
+2026-04-13 00:16:52,520 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:16:52,521 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 00:16:52,523 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 00:16:52,523 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 00:16:52,629 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:16:52,639 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:16:55,035 | INFO | car_rental_app | GET /logout
+2026-04-13 00:16:55,035 | INFO | car_rental_app | guest GET /logout
+2026-04-13 00:16:55,035 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 00:16:55,040 | INFO | car_rental_app | GET /login
+2026-04-13 00:16:55,040 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:16:55,040 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:16:55,056 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:10,789 | INFO | car_rental_app | POST /login
+2026-04-13 00:17:10,789 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:17:10,826 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 00:17:10,826 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:17:10,828 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 00:17:10,828 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 00:17:10,864 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:17:10,878 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:13,492 | INFO | car_rental_app | POST /orders/pay
+2026-04-13 00:17:13,493 | INFO | car_rental_app | guest POST /orders/pay
+2026-04-13 00:17:13,582 | INFO | car_rental_app | Order 2 paid
+2026-04-13 00:17:13,582 | INFO | car_rental_app | 127.0.0.1 - ""POST /orders/pay HTTP/1.1" 302 -"
+2026-04-13 00:17:13,584 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 00:17:13,584 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 00:17:13,619 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:17:13,631 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:23,137 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 00:17:23,137 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 00:17:23,138 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 302 -"
+2026-04-13 00:17:23,140 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 00:17:23,140 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 00:17:23,172 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:17:23,183 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:25,786 | INFO | car_rental_app | GET /logout
+2026-04-13 00:17:25,786 | INFO | car_rental_app | guest GET /logout
+2026-04-13 00:17:25,787 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 00:17:25,803 | INFO | car_rental_app | GET /login
+2026-04-13 00:17:25,803 | INFO | car_rental_app | guest GET /login
+2026-04-13 00:17:25,804 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 00:17:25,832 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:31,507 | INFO | car_rental_app | POST /login
+2026-04-13 00:17:31,507 | INFO | car_rental_app | guest POST /login
+2026-04-13 00:17:31,525 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 00:17:31,525 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 00:17:31,528 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 00:17:31,528 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 00:17:31,625 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 00:17:31,639 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:35,004 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 00:17:35,005 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 00:17:35,037 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 00:17:35,057 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:17:39,998 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 00:17:39,998 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 00:17:40,067 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 00:17:40,080 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 00:18:03,486 | INFO | car_rental_app | POST /admin/returns/create
+2026-04-13 00:18:03,487 | INFO | car_rental_app | guest POST /admin/returns/create
+2026-04-13 00:18:03,517 | ERROR | car_rental_app | Request handling error: 'ReturnDAO' object has no attribute 'create'
+2026-04-13 00:18:03,518 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/returns/create HTTP/1.1" 500 -"
+2026-04-13 01:06:08,477 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:06:08,478 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:06:08,478 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 302 -"
+2026-04-13 01:06:08,484 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:06:08,484 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:06:08,644 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:06:08,660 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:06:10,965 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 01:06:10,965 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 01:06:11,002 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 01:06:11,020 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:06:18,465 | INFO | car_rental_app | POST /admin/returns/create
+2026-04-13 01:06:18,465 | INFO | car_rental_app | guest POST /admin/returns/create
+2026-04-13 01:06:18,484 | ERROR | car_rental_app | Request handling error: 'ReturnDAO' object has no attribute 'create'
+2026-04-13 01:06:18,484 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/returns/create HTTP/1.1" 500 -"
+2026-04-13 01:06:23,600 | INFO | car_rental_app | Server stopped
+2026-04-13 01:06:23,604 | INFO | car_rental_app | Server connection closed
+2026-04-13 01:06:26,253 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 01:06:27,963 | INFO | car_rental_app | GET /
+2026-04-13 01:06:27,963 | INFO | car_rental_app | guest GET /
+2026-04-13 01:06:27,963 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 01:06:27,968 | INFO | car_rental_app | GET /login
+2026-04-13 01:06:27,968 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:06:27,981 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:06:28,002 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:06:34,389 | INFO | car_rental_app | POST /login
+2026-04-13 01:06:34,389 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:06:34,409 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 01:06:34,409 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:06:34,411 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:06:34,412 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:06:34,542 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:06:34,568 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:06:39,254 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 01:06:39,254 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 01:06:39,300 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 01:06:39,318 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:06:57,906 | INFO | car_rental_app | POST /admin/returns/create
+2026-04-13 01:06:57,906 | INFO | car_rental_app | guest POST /admin/returns/create
+2026-04-13 01:06:58,004 | INFO | car_rental_app | Return registered for order 2
+2026-04-13 01:06:58,004 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/returns/create HTTP/1.1" 302 -"
+2026-04-13 01:06:58,006 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 01:06:58,006 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 01:06:58,043 | ERROR | car_rental_app | Request handling error: 'datetime.datetime' object is not subscriptable
+2026-04-13 01:06:58,043 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 500 -"
+2026-04-13 01:09:35,772 | INFO | car_rental_app | POST /admin/returns/create
+2026-04-13 01:09:35,772 | INFO | car_rental_app | guest POST /admin/returns/create
+2026-04-13 01:09:35,922 | ERROR | car_rental_app | Request handling error: duplicate key value violates unique constraint "returns_order_id_key"
+DETAIL:  Key (order_id)=(2) already exists.
+
+2026-04-13 01:09:35,923 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/returns/create HTTP/1.1" 500 -"
+2026-04-13 01:10:20,064 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 01:10:22,012 | INFO | car_rental_app | GET /
+2026-04-13 01:10:22,012 | INFO | car_rental_app | guest GET /
+2026-04-13 01:10:22,012 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 01:10:22,019 | INFO | car_rental_app | GET /login
+2026-04-13 01:10:22,020 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:10:22,033 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:10:22,058 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:10:28,237 | INFO | car_rental_app | POST /login
+2026-04-13 01:10:28,238 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:10:28,310 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 01:10:28,310 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:10:28,318 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:10:28,318 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:10:28,735 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:10:28,800 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:10:31,437 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 01:10:31,438 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 01:10:31,579 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 01:10:31,618 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:10:45,600 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:10:45,601 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:10:45,745 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:10:45,792 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:10:56,068 | INFO | car_rental_app | GET /admin/returns
+2026-04-13 01:10:56,068 | INFO | car_rental_app | guest GET /admin/returns
+2026-04-13 01:10:56,180 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/returns HTTP/1.1" 200 -"
+2026-04-13 01:10:56,219 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:11:02,225 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:11:02,226 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:11:02,352 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:11:02,399 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:11:37,527 | INFO | car_rental_app | POST /admin/damages/create
+2026-04-13 01:11:37,528 | INFO | car_rental_app | guest POST /admin/damages/create
+2026-04-13 01:11:37,663 | INFO | car_rental_app | Damage invoice created for order 1
+2026-04-13 01:11:37,663 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/damages/create HTTP/1.1" 302 -"
+2026-04-13 01:11:37,670 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:11:37,670 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:11:37,787 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:11:37,835 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:07,796 | INFO | car_rental_app | GET /login
+2026-04-13 01:12:07,796 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:12:07,796 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 01:12:07,814 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:12:07,815 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:12:08,226 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:12:08,278 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:09,690 | INFO | car_rental_app | GET /logout
+2026-04-13 01:12:09,690 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:12:09,690 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:12:09,696 | INFO | car_rental_app | GET /login
+2026-04-13 01:12:09,696 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:12:09,696 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:12:09,715 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:17,553 | INFO | car_rental_app | POST /login
+2026-04-13 01:12:17,554 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:12:17,581 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 01:12:17,600 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:25,082 | INFO | car_rental_app | POST /login
+2026-04-13 01:12:25,082 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:12:25,163 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 01:12:25,164 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:12:25,171 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:12:25,171 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:12:25,555 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:12:25,598 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:28,466 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 01:12:28,467 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 01:12:28,550 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 01:12:28,589 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:34,242 | INFO | car_rental_app | GET /login
+2026-04-13 01:12:34,242 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:12:34,243 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 01:12:34,260 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:12:34,260 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:12:34,686 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:12:34,725 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:36,845 | INFO | car_rental_app | GET /logout
+2026-04-13 01:12:36,845 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:12:36,845 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:12:36,866 | INFO | car_rental_app | GET /login
+2026-04-13 01:12:36,866 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:12:36,867 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:12:36,912 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:12:48,758 | INFO | car_rental_app | POST /login
+2026-04-13 01:12:48,759 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:12:48,820 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 01:12:48,820 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:12:48,828 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:12:48,828 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:12:48,967 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:12:49,018 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:13:03,464 | INFO | car_rental_app | GET /logout
+2026-04-13 01:13:03,465 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:13:03,465 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:13:03,479 | INFO | car_rental_app | GET /login
+2026-04-13 01:13:03,480 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:13:03,480 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:13:03,539 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:13:11,108 | INFO | car_rental_app | POST /login
+2026-04-13 01:13:11,108 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:13:11,170 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 01:13:11,170 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:13:11,178 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:13:11,178 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:13:11,562 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:13:11,622 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:13:14,202 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:13:14,202 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:13:14,325 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:13:14,363 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:30:16,345 | INFO | car_rental_app | POST /admin/returns/create
+2026-04-13 01:30:16,346 | INFO | car_rental_app | guest POST /admin/returns/create
+2026-04-13 01:30:16,473 | ERROR | car_rental_app | Request handling error: duplicate key value violates unique constraint "returns_order_id_key"
+DETAIL:  Key (order_id)=(2) already exists.
+
+2026-04-13 01:30:16,473 | INFO | car_rental_app | 127.0.0.1 - ""POST /admin/returns/create HTTP/1.1" 500 -"
+2026-04-13 01:30:22,134 | INFO | car_rental_app | GET /login
+2026-04-13 01:30:22,135 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:30:22,135 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 01:30:22,150 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:30:22,150 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:30:22,562 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:30:22,603 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:30:24,471 | INFO | car_rental_app | GET /logout
+2026-04-13 01:30:24,472 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:30:24,472 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:30:24,489 | INFO | car_rental_app | GET /login
+2026-04-13 01:30:24,490 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:30:24,490 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:30:24,542 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:30:29,892 | INFO | car_rental_app | POST /login
+2026-04-13 01:30:29,893 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:30:29,972 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 01:30:29,973 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:30:29,979 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:30:29,980 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:30:30,131 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:30:30,178 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:30:42,880 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:30:42,880 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:30:43,000 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:30:43,020 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:22,560 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:31:22,561 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:31:22,822 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:31:22,861 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:28,807 | INFO | car_rental_app | GET /login
+2026-04-13 01:31:28,808 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:31:28,808 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 01:31:32,394 | INFO | car_rental_app | GET /logout
+2026-04-13 01:31:32,395 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:31:32,395 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:31:32,403 | INFO | car_rental_app | GET /login
+2026-04-13 01:31:32,404 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:31:32,404 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:31:32,426 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:36,975 | INFO | car_rental_app | POST /login
+2026-04-13 01:31:36,976 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:31:37,039 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 01:31:37,094 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:42,268 | INFO | car_rental_app | POST /login
+2026-04-13 01:31:42,269 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:31:42,332 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 01:31:42,383 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:48,823 | INFO | car_rental_app | POST /login
+2026-04-13 01:31:48,823 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:31:48,899 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 01:31:48,899 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:31:48,907 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:31:48,907 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:31:49,298 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:31:49,352 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:31:56,930 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:31:56,931 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:31:57,057 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:31:57,079 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:39:34,624 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 01:39:34,625 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 01:39:34,780 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 01:39:34,831 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:39:44,426 | INFO | car_rental_app | GET /login
+2026-04-13 01:39:44,426 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:39:44,426 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 01:39:44,443 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 01:39:44,444 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 01:39:44,877 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:39:44,924 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:39:47,161 | INFO | car_rental_app | GET /logout
+2026-04-13 01:39:47,161 | INFO | car_rental_app | guest GET /logout
+2026-04-13 01:39:47,162 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 01:39:47,182 | INFO | car_rental_app | GET /login
+2026-04-13 01:39:47,185 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:39:47,186 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:39:47,249 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:39:51,686 | INFO | car_rental_app | POST /login
+2026-04-13 01:39:51,686 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:39:51,751 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 01:39:51,751 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:39:51,758 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:39:51,758 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:39:51,870 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:39:51,920 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:39:58,167 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:39:58,167 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:39:58,298 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:39:58,357 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:43:44,853 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:43:44,853 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:43:45,000 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:43:45,047 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:43:52,776 | INFO | car_rental_app | Server stopped
+2026-04-13 01:43:52,776 | INFO | car_rental_app | Server connection closed
+2026-04-13 01:43:53,805 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 01:43:55,638 | INFO | car_rental_app | GET /
+2026-04-13 01:43:55,638 | INFO | car_rental_app | guest GET /
+2026-04-13 01:43:55,639 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 01:43:55,642 | INFO | car_rental_app | GET /login
+2026-04-13 01:43:55,642 | INFO | car_rental_app | guest GET /login
+2026-04-13 01:43:55,654 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 01:43:55,677 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:44:10,283 | INFO | car_rental_app | POST /login
+2026-04-13 01:44:10,283 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:44:10,357 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 01:44:10,401 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:44:14,457 | INFO | car_rental_app | POST /login
+2026-04-13 01:44:14,457 | INFO | car_rental_app | guest POST /login
+2026-04-13 01:44:14,541 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 01:44:14,541 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 01:44:14,548 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 01:44:14,549 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 01:44:14,768 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 01:44:14,805 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 01:44:21,541 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 01:44:21,542 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 01:44:21,542 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 01:44:21,542 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:00:33,752 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:00:33,752 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:00:33,753 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 02:00:33,753 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:00:37,129 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:00:37,130 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:00:37,358 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:00:37,399 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:00:39,468 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:00:39,469 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:00:39,469 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 02:00:39,469 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:00:42,958 | INFO | car_rental_app | Server stopped
+2026-04-13 02:00:42,959 | INFO | car_rental_app | Server connection closed
+2026-04-13 02:00:44,114 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 02:00:46,159 | INFO | car_rental_app | GET /
+2026-04-13 02:00:46,159 | INFO | car_rental_app | guest GET /
+2026-04-13 02:00:46,160 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 02:00:46,164 | INFO | car_rental_app | GET /login
+2026-04-13 02:00:46,164 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:00:46,177 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 02:00:46,193 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:00:51,612 | INFO | car_rental_app | POST /login
+2026-04-13 02:00:51,613 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:00:51,683 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 02:00:51,683 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 02:00:51,691 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:00:51,691 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:00:51,896 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:00:51,956 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:00:55,890 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:00:55,890 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:00:55,890 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 02:00:55,890 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:08:18,659 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:08:18,659 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:08:18,660 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 02:08:18,660 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:08:22,438 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:08:22,438 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:08:22,438 | WARNING | car_rental_app | Route not found: POST /damages/pay
+2026-04-13 02:08:22,438 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 404 -"
+2026-04-13 02:08:25,904 | INFO | car_rental_app | Server stopped
+2026-04-13 02:08:25,904 | INFO | car_rental_app | Server connection closed
+2026-04-13 02:08:26,662 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 02:08:28,311 | INFO | car_rental_app | GET /
+2026-04-13 02:08:28,312 | INFO | car_rental_app | guest GET /
+2026-04-13 02:08:28,312 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 02:08:28,315 | INFO | car_rental_app | GET /login
+2026-04-13 02:08:28,315 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:08:28,327 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 02:08:28,349 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:08:33,866 | INFO | car_rental_app | POST /login
+2026-04-13 02:08:33,866 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:08:33,884 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 02:08:33,885 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 02:08:33,887 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:08:33,887 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:08:33,956 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:08:33,975 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:08:37,075 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:08:37,075 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:08:37,075 | ERROR | car_rental_app | Request handling error: DamageService.pay_invoice() missing 1 required positional argument: 'user_id'
+2026-04-13 02:08:37,075 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 500 -"
+2026-04-13 02:11:53,215 | INFO | car_rental_app | Server stopped
+2026-04-13 02:11:53,216 | INFO | car_rental_app | Server connection closed
+2026-04-13 02:11:54,253 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 02:11:55,851 | INFO | car_rental_app | GET /
+2026-04-13 02:11:55,852 | INFO | car_rental_app | guest GET /
+2026-04-13 02:11:55,852 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 02:11:55,861 | INFO | car_rental_app | GET /login
+2026-04-13 02:11:55,861 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:11:55,878 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 02:11:55,905 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:12:01,351 | INFO | car_rental_app | POST /login
+2026-04-13 02:12:01,352 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:12:01,420 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 02:12:01,420 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 02:12:01,428 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:12:01,428 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:12:01,636 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:12:01,676 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:12:04,779 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:12:04,779 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:12:04,779 | ERROR | car_rental_app | Request handling error: 'DamageInvoiceDAO' object has no attribute 'get_by_id'
+2026-04-13 02:12:04,780 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 500 -"
+2026-04-13 02:14:23,154 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:14:23,155 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:14:23,155 | ERROR | car_rental_app | Request handling error: 'DamageInvoiceDAO' object has no attribute 'get_by_id'
+2026-04-13 02:14:23,156 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 500 -"
+2026-04-13 02:14:27,840 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:14:27,841 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:14:27,841 | ERROR | car_rental_app | Request handling error: 'DamageInvoiceDAO' object has no attribute 'get_by_id'
+2026-04-13 02:14:27,841 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 500 -"
+2026-04-13 02:14:34,065 | INFO | car_rental_app | Server stopped
+2026-04-13 02:14:34,066 | INFO | car_rental_app | Server connection closed
+2026-04-13 02:14:35,060 | INFO | car_rental_app | Server started at http://127.0.0.1:8000
+2026-04-13 02:14:36,641 | INFO | car_rental_app | GET /
+2026-04-13 02:14:36,641 | INFO | car_rental_app | guest GET /
+2026-04-13 02:14:36,641 | INFO | car_rental_app | 127.0.0.1 - ""GET / HTTP/1.1" 302 -"
+2026-04-13 02:14:36,645 | INFO | car_rental_app | GET /login
+2026-04-13 02:14:36,646 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:14:36,660 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 02:14:36,685 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:14:42,043 | INFO | car_rental_app | POST /login
+2026-04-13 02:14:42,043 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:14:42,114 | INFO | car_rental_app | User 'client11' with role 'client' logged in
+2026-04-13 02:14:42,115 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 02:14:42,125 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:14:42,125 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:14:42,340 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:14:42,410 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:14:46,080 | INFO | car_rental_app | POST /damages/pay
+2026-04-13 02:14:46,080 | INFO | car_rental_app | guest POST /damages/pay
+2026-04-13 02:14:46,202 | INFO | car_rental_app | 127.0.0.1 - ""POST /damages/pay HTTP/1.1" 302 -"
+2026-04-13 02:14:46,209 | INFO | car_rental_app | GET /client/dashboard
+2026-04-13 02:14:46,209 | INFO | car_rental_app | guest GET /client/dashboard
+2026-04-13 02:14:46,370 | INFO | car_rental_app | 127.0.0.1 - ""GET /client/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:14:46,406 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:14:56,420 | INFO | car_rental_app | GET /logout
+2026-04-13 02:14:56,420 | INFO | car_rental_app | guest GET /logout
+2026-04-13 02:14:56,420 | INFO | car_rental_app | 127.0.0.1 - ""GET /logout HTTP/1.1" 302 -"
+2026-04-13 02:14:56,438 | INFO | car_rental_app | GET /login
+2026-04-13 02:14:56,439 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:14:56,439 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 200 -"
+2026-04-13 02:14:56,500 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:15:04,641 | INFO | car_rental_app | POST /login
+2026-04-13 02:15:04,642 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:15:04,706 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 401 -"
+2026-04-13 02:15:04,778 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:15:08,928 | INFO | car_rental_app | POST /login
+2026-04-13 02:15:08,929 | INFO | car_rental_app | guest POST /login
+2026-04-13 02:15:08,950 | INFO | car_rental_app | User 'admin' with role 'admin' logged in
+2026-04-13 02:15:08,950 | INFO | car_rental_app | 127.0.0.1 - ""POST /login HTTP/1.1" 302 -"
+2026-04-13 02:15:08,952 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 02:15:08,952 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 02:15:09,095 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:15:09,112 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:15:12,007 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 02:15:12,008 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 02:15:12,091 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 02:15:12,131 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:15:19,115 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 02:15:19,115 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 02:15:19,248 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 02:15:19,303 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:20:08,941 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 02:20:08,941 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 02:20:09,098 | ERROR | car_rental_app | Request handling error: 'datetime.datetime' object is not subscriptable
+2026-04-13 02:20:09,098 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 500 -"
+2026-04-13 02:20:10,024 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 02:20:10,024 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 02:20:10,159 | ERROR | car_rental_app | Request handling error: 'datetime.datetime' object is not subscriptable
+2026-04-13 02:20:10,159 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 500 -"
+2026-04-13 02:22:48,584 | INFO | car_rental_app | GET /admin/damages
+2026-04-13 02:22:48,585 | INFO | car_rental_app | guest GET /admin/damages
+2026-04-13 02:22:48,773 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/damages HTTP/1.1" 200 -"
+2026-04-13 02:22:48,826 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:23:09,046 | INFO | car_rental_app | GET /login
+2026-04-13 02:23:09,046 | INFO | car_rental_app | guest GET /login
+2026-04-13 02:23:09,046 | INFO | car_rental_app | 127.0.0.1 - ""GET /login HTTP/1.1" 302 -"
+2026-04-13 02:23:09,068 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 02:23:09,068 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 02:23:09,396 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:23:09,414 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:23:25,596 | INFO | car_rental_app | GET /admin/dashboard
+2026-04-13 02:23:25,596 | INFO | car_rental_app | guest GET /admin/dashboard
+2026-04-13 02:23:25,968 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/dashboard HTTP/1.1" 200 -"
+2026-04-13 02:23:26,010 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:23:27,734 | INFO | car_rental_app | GET /admin/orders
+2026-04-13 02:23:27,734 | INFO | car_rental_app | guest GET /admin/orders
+2026-04-13 02:23:27,799 | INFO | car_rental_app | 127.0.0.1 - ""GET /admin/orders HTTP/1.1" 200 -"
+2026-04-13 02:23:27,856 | INFO | car_rental_app | 127.0.0.1 - ""GET /static/style.css HTTP/1.1" 200 -"
+2026-04-13 02:23:49,330 | INFO | car_rental_app | Server stopped
+2026-04-13 02:23:49,331 | INFO | car_rental_app | Server connection closed
