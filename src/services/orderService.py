@@ -3,9 +3,10 @@ from datetime import datetime
 
 class OrderService:
 
-    def __init__(self, order_dao, car_dao):
+    def __init__(self, order_dao, car_dao, damage_dao=None):
         self.order_dao = order_dao
         self.car_dao = car_dao
+        self.damage_dao = damage_dao
 
 
     # ======================
@@ -22,6 +23,10 @@ class OrderService:
         if rent_start > rent_end:
             raise Exception("Дата початку не може бути більше дати кінця")
 
+        if self.damage_dao:
+            has_unpaid = self.damage_dao.has_unpaid_by_user(user_id)
+            if has_unpaid:
+                raise Exception("Є неоплачені пошкодження")
 
         conflicts = self.order_dao.find_conflicts(car_id, rent_start, rent_end)
         if conflicts:

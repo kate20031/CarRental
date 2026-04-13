@@ -42,7 +42,7 @@ def build_application(router, logger):
     car_service = CarService(car_dao)
     order_service = OrderService(order_dao, car_dao)
     admin_service = AdminService(car_dao, order_dao, return_dao, damage_invoice_dao)
-    damage_service = DamageService(damage_invoice_dao)
+    damage_service = DamageService(damage_invoice_dao, order_dao)
 
     auth_controller = AuthController(
         auth_service=auth_service,

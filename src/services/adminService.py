@@ -40,7 +40,7 @@ class AdminService:
         )
 
         if conflicts:
-            raise Exception("Авто вже зайняте на ці дати")
+            raise Exception("Авто вже зайняте на цей період")
 
         self.order_dao.update_status(order_id, "approved")
         self.car_dao.set_unavailable(order["car_id"])
