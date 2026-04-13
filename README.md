@@ -106,4 +106,4 @@ Password: admin
 ## Author
 
 Educational backend project focused on architecture, business logic, and testing.
-```
+
